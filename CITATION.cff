@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "Brazilian Portuguese: most common words and verb conjugations"
+message: "If you use this data, please cite it as below."
+type: dataset
+authors:
+  - name: "Falatastic"
+    website: "https://falatastic.com/"
+url: "https://falatastic.com/most-common-portuguese-words/"
+repository-code: "https://github.com/plgn107-afk/brazilian-portuguese-words"
+license: CC-BY-SA-4.0
+keywords:
+  - Brazilian Portuguese
+  - word frequency
+  - verb conjugation
+  - language learning

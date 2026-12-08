@@ -1,0 +1,505 @@
+rank,word,english,part_of_speech,pronunciation_hint,example_pt,example_en,note
+1,que,"that, what, than",conjunction,kee,O que você quer comer?,What do you want to eat?,"also used as a pronoun: what, which"
+2,não,"no, not",adverb,nowng,Eu não tenho tempo hoje.,I don't have time today.,
+3,o,"the, him, it",article,oo,O carro está na garagem.,The car is in the garage.,masculine singular; also pronoun
+4,de,"of, from, about",preposition,jee,Eu sou de São Paulo.,I am from São Paulo.,
+5,a,"the, to, her",article,ah,A casa é muito bonita.,The house is very pretty.,feminine singular; also preposition and pronoun
+6,é,"is, are, yes",verb,EH,Ele é meu melhor amigo.,He is my best friend.,"verb ser, 3rd person singular: is"
+7,você,you,pronoun,voh-SEH,Você quer tomar um café?,Do you want to have a coffee?,"singular, used in most of Brazil"
+8,e,and,conjunction,ee,Eu gosto de arroz e feijão.,I like rice and beans.,
+9,eu,I,pronoun,EH-oo,Eu moro no Brasil.,I live in Brazil.,
+10,um,"a, an, one",article,oong,Eu preciso de um favor.,I need a favor.,masculine singular; also numeral
+11,para,"for, to, toward",preposition,PAH-rah,Isso é para você.,This is for you.,often shortened to pra in speech
+12,está,"is, are",verb,es-TAH,Ela está muito feliz hoje.,She is very happy today.,"verb estar, 3rd person: temporary state or location"
+13,uma,"a, an, one",article,OO-mah,Tenho uma pergunta para você.,I have a question for you.,feminine singular; also numeral
+14,se,"if, oneself, each other",conjunction,see,"Se chover, eu fico em casa.","If it rains, I'll stay home.",also reflexive pronoun
+15,com,with,preposition,kohng,Vou ao cinema com meus amigos.,I'm going to the movies with my friends.,
+16,por,"by, for, through",preposition,pohr,Obrigado por tudo!,Thanks for everything!,
+17,ele,"he, it",pronoun,EH-lee,Ele trabalha no centro.,He works downtown.,
+18,isso,"that, this",pronoun,EE-soo,Isso é muito importante.,That is very important.,refers to things or ideas
+19,em,"in, on, at",preposition,eng,Estou em casa agora.,I am at home now.,
+20,do,"of the, from the",contraction,doo,Gosto muito do clima aqui.,I really like the weather here.,contraction of de + o
+21,me,"me, to me, myself",pronoun,mee,Você pode me ajudar?,Can you help me?,
+22,mas,but,conjunction,mahs,"Quero ir, mas estou cansado.","I want to go, but I'm tired.",
+23,como,"how, like, as",adverb,KOH-moo,Como você está hoje?,How are you today?,"also verb comer, 1st person: I eat"
+24,bem,"well, very, good",adverb,beng,Tudo bem com você?,Is everything good with you?,
+25,da,"of the, from the",contraction,dah,A cor da camisa é azul.,The color of the shirt is blue.,contraction of de + a
+26,no,"in the, at the, on the",contraction,NOO,Estou no cinema.,I'm at the movies.,contraction of em + o
+27,os,the,article,OOS,Os meninos brincam.,The boys play.,masculine plural article
+28,ela,she,pronoun,EH-la,Ela está aqui.,She is here.,subject pronoun
+29,na,"in the, at the, on the",contraction,NAH,Vou na praia.,I'm going to the beach.,contraction of em + a
+30,sim,yes,adverb,SEENG,"Sim, eu quero.","Yes, I want.",
+31,aqui,here,adverb,ah-KEE,Fique aqui.,Stay here.,
+32,mais,"more, plus",adverb,MAHYS,Quero mais água.,I want more water.,
+33,tem,has,verb,TENG,Ele tem um carro.,He has a car.,verb ter third person singular has
+34,meu,my,adjective,ME-oo,Este é meu livro.,This is my book.,masculine singular possessive
+35,seu,"your, his, her",adjective,SE-oo,Este é seu caderno.,This is your notebook.,formal your or his or her
+36,muito,"very, much, a lot",adverb,MWE-too,Eu gosto muito disso.,I like this very much.,"very, much, or a lot depending on context"
+37,foi,"was, went",verb,FOY,Ela foi ao cinema.,She went to the movies.,verb ser or ir preterite was or went
+38,as,the,article,AZ,Eu vejo as flores.,I see the flowers.,feminine plural definite article
+39,vai,goes,verb,VY,Ele vai à escola.,He goes to school.,verb ir third person present goes
+40,sua,"your, his, her",adjective,SU-ah,Onde está sua chave?,Where is your key?,feminine singular possessive
+41,estou,I am,verb,es-TOO,Ele sabe que estou aqui.,He knows I am here.,"verb estar, 1st person singular: I am"
+42,vamos,"let's go, we go",verb,VA-moos,Acho que vamos sair.,I think we're going out.,"verb ir, 1st person plural: let's go, we go"
+43,tudo,"everything, all",pronoun,TOO-doo,Quero tudo isso.,I want all this.,
+44,minha,my,adjective,MEE-nya,Onde está minha chave?,Where is my key?,feminine singular of meu
+45,só,"only, just",adverb,SOH,Você quer só isso?,You only want this?,
+46,então,"then, so",adverb,en-TAH-oo,Fale então comigo.,Then talk to me.,
+47,pode,"can, is able to",verb,POH-jee,Você pode ajudar?,Can you help?,"verb poder, 3rd person singular: can"
+48,agora,now,adverb,ah-GOH-rah,Vou sair agora.,I'm leaving now.,
+49,vou,"go, will",verb,VOH,Eu vou ao mercado hoje.,I am going to the market today.,1st person singular of ir
+50,ser,to be,verb,SEH-rr,Quero ser feliz aqui.,I want to be happy here.,infinitive form
+51,quando,when,conjunction,kwun-DOO,Quando você chega em casa?,When do you arrive home?,
+52,fazer,"to do, to make",verb,fa-ZEH-rr,Preciso fazer o almoço agora.,I need to make lunch now.,
+53,sei,I know,verb,SAY,Eu não sei a resposta.,I do not know the answer.,1st person singular of saber
+54,eles,they,pronoun,EH-leys,Eles estão estudando português.,They are studying Portuguese.,
+55,nós,we,pronoun,NAWS,Nós vamos sair hoje.,We are going out today.,
+56,tenho,I have,verb,TEN-yoo,Eu tenho um carro novo.,I have a new car.,1st person singular of ter
+57,te,"you, to you",pronoun,tchi,Eu te amo.,I love you.,object pronoun for tu
+58,estava,was,verb,es-TAH-vah,Ela estava em casa.,She was at home.,"verb estar, 1st or 3rd person singular past"
+59,certo,"right, correct, sure",adjective,SEH-too,Isso está certo.,This is correct.,
+60,quer,wants,verb,KEH-r,Ele quer comer.,He wants to eat.,"verb querer, 3rd person singular present"
+61,sabe,knows,verb,SAH-bee,Ele sabe a verdade.,He knows the truth.,"verb saber, 3rd person singular present"
+62,já,"already, now",adverb,JAH,Eu já terminei.,I already finished.,
+63,era,was,verb,EH-rah,Era uma vez um rei.,Once upon a time there was a king.,"verb ser, 1st or 3rd person singular past"
+64,nos,"us, to us",pronoun,NOOS,Ele nos viu.,He saw us.,
+65,quem,who,pronoun,KEM,Quem é você?,Who are you?,
+66,ou,or,conjunction,OH,Você quer café ou chá?,Do you want coffee or tea?,
+67,ao,"to the, at the",contraction,OW,Ele foi ao cinema.,He went to the movies.,contraction of a + o
+68,nada,"nothing, anything",pronoun,NA-dah,Não tem nada aqui.,There is nothing here.,
+69,disse,said,verb,JEE-seh,Ele disse a verdade.,He told the truth.,"past tense of dizer, 3rd person singular"
+70,há,"there is, there are, ago",verb,AH,Há muito tempo não nos vemos.,We have not seen each other for a long time.,form of haver
+71,lá,there,adverb,LAH,Vamos lá agora.,Let's go there now.,
+72,onde,where,adverb,OWN-jee,Onde você mora?,Where do you live?,
+73,quero,want,verb,KE-roo,Eu quero um café.,I want a coffee.,"verb querer, 1st person"
+74,bom,"good, nice",adjective,bohn,Tenha um bom dia.,Have a good day.,
+75,ter,"have, to have",verb,teh-R,Eu preciso ter paciência.,I need to have patience.,
+76,sou,am,verb,soh,Eu sou brasileiro.,I am Brazilian.,"verb ser, 1st person"
+77,são,are,verb,sah-ohn,Eles são meus amigos.,They are my friends.,"verb ser, 3rd person plural"
+78,dizer,"say, tell",verb,dee-ZEH-R,O que você quer dizer?,What do you mean?,
+79,posso,"can, may",verb,POH-soo,Posso entrar?,Can I come in?,"verb poder, 1st person"
+80,acho,"think, find",verb,AH-shoo,Eu acho que sim.,I think so.,"verb achar, 1st person"
+81,sobre,"about, on, over",preposition,SOH-bre,Fale sobre o seu dia.,Talk about your day.,
+82,mim,me,pronoun,MEEM,Isso é para mim.,This is for me.,
+83,porque,"because, why",conjunction,por-KEE,Não fui porque estava cansado.,I did not go because I was tired.,
+84,mesmo,"same, even, really",adjective,MEZ-moo,Nós temos o mesmo carro.,We have the same car.,
+85,coisa,thing,noun,COY-za,Preciso comprar uma coisa.,I need to buy one thing.,
+86,todos,"all, everyone",pronoun,TOH-doos,Todos estão aqui hoje.,Everyone is here today.,
+87,estão,are,verb,es-TOWNG,Eles estão na escola.,They are at school.,"verb estar, 3rd person plural"
+88,algo,something,pronoun,AL-goo,Quero comer algo agora.,I want to eat something now.,
+89,até,"until, up to, even",preposition,a-TEE,Até amanhã.,See you tomorrow.,
+90,tempo,"time, weather",noun,TEM-poo,Não tenho tempo hoje.,I do not have time today.,
+91,assim,"like this, so, this way",adverb,a-SEENG,Não fale assim.,Do not speak like that.,
+92,nunca,never,adverb,NOONG-ka,Eu nunca vi isso.,I have never seen this.,
+93,vocês,you (plural),pronoun,voo-SEES,Vocês vão sair?,Are you going out?,
+94,esse,that,pronoun,EH-see,O que é esse livro?,What is that book?,Demonstrative pronoun
+95,casa,"house, home",noun,KA-za,Vou para casa agora.,I am going home now.,
+96,quê,what,pronoun,KEH,Você quer o quê?,What do you want?,Used at end of sentence or alone
+97,à,"to the, at the",preposition,ah,Vou à praia hoje.,I am going to the beach today.,contraction of a + a
+98,ver,"to see, to watch",verb,vehr,Preciso ver esse filme.,I need to see this movie.,infinitive form
+99,também,"also, too, as well",adverb,tam-BENG,Eu também quero ir.,I also want to go.,
+100,pra,"for, to",preposition,prah,Isso é pra você.,This is for you.,colloquial contraction of para
+101,ainda,"still, yet",adverb,ah-EEN-dah,Ele ainda não chegou.,He has not arrived yet.,
+102,tão,"so, such",adverb,tawng,Você é tão gentil.,You are so kind.,
+103,dos,"of the, from the",contraction,dohs,Gosto dos seus olhos.,I like your eyes.,contraction of de + os
+104,cara,"guy, face, dude",noun,CAH-rah,Aquele cara é muito legal.,That guy is very nice.,informal term for a person or face
+105,favor,favor,noun,fah-VOH,Faz um favor para mim?,Can you do me a favor?,often used in por favor
+106,ir,to go,verb,EE,Eu preciso ir agora.,I need to go now.,infinitive form
+107,melhor,"better, best",adjective,mew-YOH,Este é o melhor dia.,This is the best day.,
+108,noite,"night, evening",noun,NOY-chee,Boa noite para você.,Good night to you.,
+109,sem,without,preposition,seng,Estou sem dinheiro hoje.,I am without money today.,
+110,temos,we have,verb,TEE-moos,Nós temos muita sorte.,We have a lot of luck.,"verb ter, 1st person plural"
+111,obrigado,thank you,interjection,oh-bree-GAH-doo,Muito obrigado pela ajuda.,Thank you very much for the help.,use obrigada if you are female
+112,dia,day,noun,DJEE-ah,Tenha um bom dia.,Have a good day.,
+113,talvez,"maybe, perhaps",adverb,taw-VEZ,Talvez eu vá hoje.,Maybe I will go today.,
+114,pai,"father, dad",noun,PYE,Meu pai trabalha muito.,My father works a lot.,
+115,estamos,we are,verb,es-TAA-moos,Nós estamos muito felizes.,We are very happy.,"verb estar, 1st person plural"
+116,esta,this,pronoun,ES-tah,Esta casa é linda.,This house is beautiful.,feminine form of this
+117,alguém,"someone, somebody",pronoun,aw-GEHNG,Alguém ligou para você.,Someone called you.,
+118,mãe,"mother, mom",noun,MAA-eyng,Minha mãe é legal.,My mother is nice.,
+119,vida,life,noun,VEE-dah,A vida é bela.,Life is beautiful.,
+120,senhor,"sir, gentleman, lord",noun,sen-YOHR,"Sim, senhor.","Yes, sir.",Formal address for men
+121,este,this,pronoun,ES-chee,Este livro é meu.,This book is mine.,Masculine singular demonstrative pronoun
+122,isto,this,pronoun,IS-too,O que é isto?,What is this?,Neutral demonstrative pronoun
+123,sempre,"always, forever",adverb,SEM-pree,Eu sempre estudo aqui.,I always study here.,
+124,anos,years,noun,AH-noos,Tenho vinte anos.,I am twenty years old.,Plural of ano
+125,vez,"time, turn, occasion",noun,VEZ,Uma vez por semana.,Once a week.,
+126,verdade,"truth, fact",noun,ver-DAH-jee,É a pura verdade.,It is the plain truth.,
+127,seus,"your, yours",pronoun,SEE-oos,Onde estão os seus documentos?,Where are your documents?,plural of seu
+128,dele,"his, of him",contraction,DEE-lee,Este é o carro dele.,This is his car.,contraction of de + ele
+129,ficar,"to stay, to become, to be",verb,fee-KAW,Eu vou ficar em casa hoje.,I will stay home today.,
+130,parece,"seems, looks like",verb,pa-REE-see,Isso parece uma boa ideia.,That seems like a good idea.,from verb parecer
+131,oh,oh,interjection,OH,"Oh, eu esqueci a chave.","Oh, I forgot the key.",
+132,claro,"clear, of course, bright","adjective, adverb",KLA-roo,Claro que eu vou com você.,Of course I will go with you.,
+133,depois,"after, later",adverb,de-POYS,Vamos conversar depois do jantar.,Let us talk after dinner.,
+134,tinha,had,verb,TEE-nya,Eu tinha muito trabalho ontem.,I had a lot of work yesterday.,"verb ter, imperfect past"
+135,falar,"to speak, to talk",verb,fa-LAR,Eu preciso falar com você.,I need to talk to you.,
+136,coisas,things,noun,KOY-zuhs,Eu tenho muitas coisas para fazer.,I have many things to do.,
+137,antes,before,adverb,AN-chees,Lave as mãos antes de comer.,Wash your hands before eating.,
+138,pessoas,people,noun,pe-SO-uhs,Muitas pessoas gostam de viajar.,Many people like to travel.,
+139,pouco,"little, few","adjective, adverb",PO-koo,Eu comi pouco hoje.,I ate little today.,
+140,pelo,"through the, by the",contraction,PE-loo,Ele passou pelo parque.,He passed through the park.,contraction of por + o
+141,preciso,"need, necessary","verb, adjective",pre-SEE-zoo,Eu preciso de ajuda agora.,I need help now.,verb precisar (1st person singular) or adjective (necessary)
+142,apenas,"only, just",adverb,a-PE-nahs,Apenas uma pessoa veio.,Only one person came.,
+143,homem,man,noun,O-meing,Aquele homem é meu pai.,That man is my father.,
+144,deve,"must, should, owe",verb,DE-vee,Ele deve chegar agora.,He should arrive now.,"verb dever, 3rd person singular"
+145,nem,"neither, nor, not even",adverb,neing,Nem eu sei a resposta.,Not even I know the answer.,
+146,boa,good,adjective,BO-ah,Tenha uma boa viagem.,Have a good trip.,
+147,dois,two,numeral,do-ees,Eu quero dois cafés.,I want two coffees.,
+148,fazendo,"doing, making",verb,fa-ZEN-doo,O que você está fazendo?,What are you doing?,gerund of fazer
+149,todo,"all, every, whole",adjective,TO-doo,Eu trabalho todo dia.,I work every day.,
+150,lugar,"place, spot, location",noun,loo-GAW,Este é um bom lugar.,This is a good place.,
+151,faz,"does, makes",verb,FAHS,Ele faz tudo sozinho.,He does everything alone.,"verb fazer, 3rd person singular present"
+152,acha,"thinks, finds",verb,A-sha,O que você acha disso?,What do you think about this?,"verb achar, 3rd person singular present"
+153,fez,"did, made",verb,FEHS,Ela fez um bolo.,She made a cake.,"verb fazer, 3rd person singular past tense"
+154,aí,"there, then",adverb,a-EE,Fica aí um pouco.,Stay there for a bit.,
+155,fora,"outside, out",adverb,FO-ha,O cachorro está fora.,The dog is outside.,
+156,estar,to be,verb,es-TAH,Eu preciso estar pronto.,I need to be ready.,infinitive form of to be
+157,qual,"which, what",pronoun,KWAU,Qual é o seu nome?,What is your name?,
+158,disso,"about that, of that",contraction,DJEE-soo,Eu não gosto disso.,I do not like that.,contraction of de + isso
+159,trabalho,"work, job",noun,tra-BAW-lyoo,Eu tenho muito trabalho hoje.,I have a lot of work today.,
+160,precisa,"needs, requires",verb,pre-SEE-zah,Ela precisa de ajuda.,She needs help.,3rd person singular of precisar
+161,das,"of the, from the",contraction,dahs,Eu gosto das flores.,I like the flowers.,contraction of de + as
+162,hoje,today,adverb,OH-jee,Vou sair hoje.,I am going out today.,
+163,ninguém,"nobody, no one",pronoun,neen-GAY-ee,Ninguém sabe a resposta.,Nobody knows the answer.,
+164,novo,"new, young",adjective,NOH-voo,Comprei um carro novo.,I bought a new car.,
+165,queria,"wanted, would like",verb,kee-REE-ah,Eu queria um café.,I would like a coffee.,imperfect tense of querer
+166,ei,hey,interjection,AY,"Ei, você pode me ajudar?","Hey, can you help me?",
+167,comigo,with me,pronoun,ko-MEE-goo,Venha comigo agora.,Come with me now.,
+168,mundo,world,noun,MOON-doo,O mundo é muito grande.,The world is very big.,
+169,saber,to know,verb,sa-BEH,Eu preciso saber a verdade.,I need to know the truth.,
+170,alguma,"some, any",pronoun,aw-GOO-ma,Você tem alguma dúvida?,Do you have any questions?,
+171,dar,to give,verb,dah,Pode me dar um copo?,Can you give me a glass?,
+172,podemos,we can,verb,po-DEH-moos,Nós podemos ir hoje.,We can go today.,"verb poder, 1st person plural: we can"
+173,grande,"big, large, great",adjective,GRAWN-dee,Esta casa é muito grande.,This house is very big.,
+174,sinto,I feel,verb,SEEN-too,Eu sinto muito por isso.,I am very sorry for that.,"verb sentir, 1st person singular: I feel"
+175,seja,"be, let it be",verb,SEH-jah,Que seja o que Deus quiser.,Let it be what God wants.,subjunctive form of ser
+176,nossa,our,pronoun,NAW-sah,Essa é nossa casa.,This is our house.,feminine form of nosso
+177,poderia,could,verb,po-deh-REE-ah,Você poderia me ajudar?,Could you help me?,conditional of poder
+178,dinheiro,money,noun,jee-NYEH-roo,Eu não tenho dinheiro.,I do not have money.,
+179,suas,"your, hers, theirs",pronoun,SOO-ahs,Onde estão suas chaves?,Where are your keys?,plural feminine possessive
+180,será,will be,verb,seh-RAH,Amanhã será um dia bom.,Tomorrow will be a good day.,future of ser
+181,nome,name,noun,NAW-mee,Qual é o seu nome?,What is your name?,
+182,quanto,"how much, how many",pronoun,KWAWN-too,Quanto custa isso?,How much does this cost?,
+183,qualquer,"any, whichever",adjective,kwaw-KEHR,Pode ser qualquer dia.,It can be any day.,
+184,pela,"by the, through the",contraction,PEH-la,Ela passou pela porta.,She went through the door.,contraction of por + a
+185,outro,"other, another",adjective,OW-troo,Preciso de outro copo.,I need another glass.,
+186,vá,go,verb,VAH,Vá embora agora.,Go away now.,imperative of ir
+187,lhe,"him, her, to you",pronoun,LYEE,Eu lhe dei o livro.,I gave him the book.,indirect object pronoun
+188,dela,"of her, hers",contraction,DEH-la,Esta é a casa dela.,This is her house.,contraction of de + ela
+189,nosso,"our, ours",adjective,NOH-soo,Este é o nosso carro.,This is our car.,
+190,oi,"hi, hello",interjection,OY,"Oi, tudo bem?","Hi, how are you?",
+191,meus,"my, mine",pronoun,MEH-oos,Esses são meus livros.,These are my books.,plural possessive pronoun
+192,desculpe,"sorry, excuse me",interjection,des-KOOL-pee,Desculpe pelo atraso.,Sorry for the delay.,imperative form of desculpar
+193,filho,"son, child",noun,FEE-lyoo,Ele é meu filho.,He is my son.,masculine
+194,certeza,"certainty, sure",noun,ser-CHEH-zah,Tenho certeza disso.,I am sure of that.,often used in com certeza
+195,vão,"go, are going",verb,VOWNG,Eles vão sair hoje.,They are going to go out today.,"verb ir, 3rd person plural"
+196,outra,"other, another",pronoun,OH-trah,Quero outra chance.,I want another chance.,feminine
+197,sair,"to go out, to leave",verb,sa-EER,Eu vou sair hoje à noite.,I am going out tonight.,
+198,toda,"every, all, whole",adjective,TO-dah,Ela trabalha toda semana.,She works every week.,
+199,volta,"turn, return, trip",noun,VOW-tah,A volta é muito longa.,The return trip is very long.,
+200,problema,"problem, issue",noun,pro-BLEH-mah,Não tem problema nenhum.,There is no problem at all.,
+201,obrigada,thank you,interjection,o-bri-GAH-dah,Muito obrigada pela ajuda.,Thank you very much for the help.,used by female speakers
+202,olá,"hello, hi",interjection,o-LAH,"Olá, como você está?","Hello, how are you?",
+203,tipo,"type, kind, like",noun,TEE-poo,Qual é o tipo de comida?,What is the type of food?,
+204,realmente,"really, actually",adverb,hee-a-MEN-chee,Eu realmente preciso ir agora.,I really need to go now.,
+205,sabia,"knew, wise",verb,sa-BEE-ah,Eu sabia que você viria.,I knew you would come.,imperfect tense of saber
+206,aconteceu,"happened, occurred",verb,a-kon-te-SE-oo,O que aconteceu ontem?,What happened yesterday?,
+207,menos,"less, fewer",adverb,ME-nus,Eu quero menos açúcar.,I want less sugar.,
+208,mulher,"woman, wife",noun,moo-YEH,Ela é uma mulher inteligente.,She is an intelligent woman.,
+209,algum,"some, any",pronoun,aw-GOOM,Você tem algum plano?,Do you have any plan?,
+210,diga,"say, tell",verb,DEE-gah,Diga a verdade para ele.,Tell him the truth.,imperative of dizer
+211,falando,"speaking, talking",verb,fa-LAWN-doo,Estamos falando sobre trabalho.,We are talking about work.,gerund of falar
+212,espere,wait,verb,es-PEH-re,"Espere um minuto, por favor.","Wait a minute, please.",imperative of esperar
+213,ótimo,"great, excellent",adjective,OH-chee-moo,Esse filme é ótimo.,This movie is great.,
+214,carro,car,noun,KAH-hoo,Meu carro é azul.,My car is blue.,
+215,vezes,times,noun,VEH-zeez,Às vezes eu estudo.,Sometimes I study.,
+216,amigo,friend,noun,ah-MEE-goo,Ele é meu melhor amigo.,He is my best friend.,
+217,primeiro,first,numeral,pree-MAY-roo,Ele foi o primeiro da fila.,He was the first in line.,
+218,deveria,should,verb,de-ve-REE-ah,Você deveria dormir cedo.,You should sleep early.,"verb dever, conditional"
+219,seria,would be,verb,se-REE-ah,Isso seria muito legal.,That would be very cool.,"verb ser, conditional"
+220,venha,come,verb,VAY-nyah,Venha aqui agora.,Come here now.,"verb vir, imperative or subjunctive"
+221,três,three,numeral,TREHS,Eu tenho três irmãos.,I have three siblings.,
+222,entre,"between, among",preposition,EN-treh,O gato está entre as caixas.,The cat is between the boxes.,
+223,daqui,"from here, from now",adverb,da-KEE,Saia daqui agora.,Get out of here now.,contraction of de + aqui
+224,sério,"serious, really",adjective,SEH-ree-oo,Você está falando sério?,Are you serious?,
+225,diz,"says, tells",verb,DEEZ,Ele diz que vai chegar cedo.,He says he will arrive early.,"verb dizer, 3rd person singular"
+226,voltar,"to return, to come back",verb,vol-TAH,Eu preciso voltar para casa.,I need to return home.,
+227,ah,"ah, oh",interjection,AH,"Ah, entendi o que você disse.","Ah, I understood what you said.",
+228,parte,"part, portion",noun,PAR-chee,Esta é a melhor parte do filme.,This is the best part of the movie.,
+229,amor,love,noun,a-MOR,O amor é lindo.,Love is beautiful.,
+230,feliz,happy,adjective,fe-LEEZ,Estou muito feliz hoje.,I am very happy today.,
+231,às,"to the, at the",contraction,AHZ,Cheguei às oito horas.,I arrived at eight o'clock.,contraction of a + as
+232,viu,"saw, did you see",verb,VEE-oo,Você viu aquilo?,Did you see that?,"verb ver, 3rd person past or informal question"
+233,embora,"although, even though",conjunction,em-BOH-ra,Saí embora estivesse chovendo.,I left although it was raining.,
+234,família,family,noun,fa-MEE-lya,Minha família é grande.,My family is big.,
+235,olhe,look,verb,OH-lee,Olhe para mim.,Look at me.,imperative form of olhar
+236,atrás,"behind, back",adverb,ah-TRAHZ,O gato está atrás da porta.,The cat is behind the door.,
+237,tenha,have,verb,TEN-yah,Espero que você tenha um bom dia.,I hope you have a good day.,"verb ter, subjunctive 1st/3rd person"
+238,faça,"do, make",verb,FAH-sah,Faça o que eu digo.,Do what I say.,"verb fazer, imperative or subjunctive 1st/3rd person"
+239,pensei,thought,verb,pen-SAY,Eu pensei em você hoje.,I thought about you today.,"verb pensar, past tense 1st person"
+240,ajudar,help,verb,ah-joo-DAH,Você pode me ajudar?,Can you help me?,
+241,todas,"all, every",pronoun,TOH-dahs,Todas as pessoas foram embora.,All the people left.,
+242,olha,"look, watch",verb,OH-lah,Olha quem chegou!,Look who arrived!,"verb olhar, imperative or present 3rd person"
+243,aquele,that,pronoun,ah-KEH-lee,Aquele carro é meu.,That car is mine.,
+244,duas,two,numeral,DOO-ahs,Tenho duas irmãs.,I have two sisters.,
+245,querida,"dear, beloved",adjective,keh-REE-dah,Você é muito querida.,You are very dear.,
+246,frente,front,noun,FREN-chee,Ele mora na frente.,He lives in the front.,
+247,vi,saw,verb,VEE,Eu vi aquele filme.,I saw that movie.,"verb ver, 1st person past: I saw"
+248,indo,going,verb,EEN-doo,Estou indo agora.,I am going now.,gerund of ir
+249,alguns,"some, a few",pronoun,aw-GOONZ,Tenho alguns amigos aqui.,I have some friends here.,
+250,dias,days,noun,JEE-ahs,Faltam dois dias.,Two days left.,
+251,fui,"went, was",verb,FOO-ee,Eu fui ao mercado.,I went to the market.,"verb ser or ir, 1st person past"
+252,vem,comes,verb,VEM,Ele vem comigo hoje.,He comes with me today.,"verb vir, 3rd person singular present"
+253,lado,side,noun,LA-doo,Fique do meu lado.,Stay by my side.,
+254,podem,"can, are able to",verb,PO-deem,Eles podem ir agora.,They can go now.,"verb poder, 3rd person plural present"
+255,fiz,"did, made",verb,FIZ,Eu fiz o jantar.,I made dinner.,"verb fazer, 1st person singular past"
+256,nas,in the,contraction,NAZ,As chaves estão nas caixas.,The keys are in the boxes.,contraction of em + as
+257,pare,stop,verb,PA-ree,Pare de falar agora.,Stop talking now.,imperative form of parar
+258,tarde,"afternoon, late","noun, adverb",TAR-dee,A tarde está bonita.,The afternoon is beautiful.,
+259,gosto,"taste, like",noun/verb,GOS-too,Eu gosto de café.,I like coffee.,noun taste or verb like (first person singular)
+260,precisamos,we need,verb,preh-see-ZAH-moos,Precisamos ir agora.,We need to go now.,"verb precisar, first person plural"
+261,caso,"case, if",noun/conjunction,KAH-zoo,"Em caso de dúvida, pergunte.","In case of doubt, ask.",also used as a conjunction meaning in case
+262,fique,"stay, be",verb,FEE-kee,Fique à vontade.,Feel free.,subjunctive or imperative form of ficar
+263,dentro,"inside, within",preposition,DEN-troo,Está dentro da caixa.,It is inside the box.,
+264,cidade,"city, town",noun,see-DAH-jee,Eu moro nesta cidade.,I live in this city.,
+265,momento,moment,noun,moh-MEN-too,"Só um momento, por favor.","Just a moment, please.",
+266,pegar,"take, grab, catch",verb,peh-GAH,Preciso pegar o ônibus.,I need to catch the bus.,
+267,foram,"were, went",verb,FO-rung,Eles foram embora cedo.,They left early.,past tense of ser or ir
+268,nenhum,"no, none, not any",pronoun,ne-NYOOM,Não tenho nenhum problema com isso.,I have no problem with that.,negative pronoun
+269,gente,"people, us, folks",noun,JEN-chee,A gente vai sair hoje.,We are going out today.,often used as informal we
+270,somos,are,verb,SO-moos,Nós somos muito felizes.,We are very happy.,"verb ser, 1st person plural"
+271,amanhã,tomorrow,adverb,a-ma-NYA,Amanhã eu vou trabalhar.,Tomorrow I will work.,
+272,fosse,"were, might be",verb,FO-see,Se eu fosse você eu iria.,If I were you I would go.,imperfect subjunctive of ser or ir
+273,cabeça,head,noun,ka-BE-sa,Minha cabeça está doendo.,My head is hurting.,
+274,gostaria,would like,verb,gos-ta-REE-a,Eu gostaria de um café.,I would like a coffee.,conditional tense of gostar
+275,amigos,friends,noun,a-MEE-goos,Meus amigos estão chegando.,My friends are arriving.,
+276,mal,"bad, badly, evil","adverb, adjective, noun",MAW,Ele se sente mal hoje.,He feels bad today.,
+277,enquanto,while,conjunction,en-KWAN-too,"Enquanto você estuda, eu cozinho.","While you study, I cook.",
+278,homens,men,noun,O-meens,Aqueles homens são gentis.,Those men are kind.,
+279,logo,"soon, then, therefore","adverb, conjunction",LO-goo,Eu volto logo.,I will be back soon.,
+280,deles,"their, theirs",pronoun,DE-lees,Esta é a casa deles.,This is their house.,contraction of de + eles
+281,desde,"since, from",preposition,DEZ-jee,Moro aqui desde janeiro.,I have lived here since January.,
+282,tanto,"so much, so many","adverb, adjective, pronoun",TANG-too,Ele comeu tanto hoje.,He ate so much today.,
+283,garota,girl,noun,ga-RO-ta,Aquela garota é muito simpática.,That girl is very nice.,
+284,pessoa,person,noun,pe-SO-a,Ela é uma pessoa incrível.,She is an incredible person.,
+285,legal,"cool, nice",adjective,le-GAW,Que ideia legal!,What a cool idea!,
+286,amo,love,verb,A-moh,Eu amo viajar com você.,I love traveling with you.,"verb amar, 1st person: I love"
+287,rápido,"fast, quick","adjective, adverb",RA-pee-doo,"Por favor, fale mais rápido.","Please, speak faster.",
+288,algumas,"some, a few",pronoun,aw-GOO-mahs,Tenho algumas dúvidas sobre isso.,I have some questions about this.,
+289,cada,"each, every",pronoun,KA-da,Cada dia é uma nova oportunidade.,Each day is a new opportunity.,
+290,jeito,"way, manner, style",noun,JAY-too,Esse é o meu jeito de viver.,This is my way of living.,
+291,tentando,trying,verb,ten-TAHN-doo,Estou tentando falar português.,I am trying to speak Portuguese.,gerund of tentar
+292,meio,"half, middle, a bit",adverb/adjective,MAY-oo,Estou meio cansado hoje.,I am a bit tired today.,also used as a bit
+293,outros,"others, other",pronoun/adjective,OW-troos,Preciso de outros livros.,I need other books.,
+294,têm,have,verb,TAYNG,Eles têm muito dinheiro.,They have a lot of money.,"verb ter, 3rd person plural"
+295,medo,fear,noun,MAY-doo,Eu tenho medo do escuro.,I am afraid of the dark.,
+296,minhas,"my, mine",pronoun,MEE-nyahs,Onde estão minhas chaves?,Where are my keys?,
+297,importa,matters,verb,im-POR-tah,Isso não importa agora.,That does not matter now.,
+298,irmão,brother,noun,eer-MAWNG,Meu irmão mora em São Paulo.,My brother lives in Sao Paulo.,
+299,errado,"wrong, incorrect",adjective,eh-HAH-doo,Você está errado sobre isso.,You are wrong about that.,
+300,história,"history, story",noun,his-TOH-ree-ah,Me conta uma história.,Tell me a story.,
+301,primeira,first,adjective,pri-MAY-rah,Esta é a primeira vez.,This is the first time.,
+302,quase,"almost, nearly",adverb,KWAH-zee,Já são quase dez horas.,It is almost ten o'clock.,
+303,horas,hours,noun,OH-rahs,Esperei por duas horas.,I waited for two hours.,
+304,encontrar,"to find, to meet",verb,en-kon-TAH,Preciso encontrar minhas chaves.,I need to find my keys.,
+305,nova,new,adjective,NOH-vah,Comprei uma casa nova.,I bought a new house.,
+306,essas,"these, those",pronoun,EH-sahs,O que são essas coisas?,What are these things?,"demonstrative pronoun, feminine plural"
+307,pessoal,"people, guys",noun,pess-ow-AW,O pessoal vai viajar hoje.,The guys are going to travel today.,
+308,dá,"gives, allows, works",verb,DAH,Ele dá um presente para ela.,He gives a gift to her.,"verb dar, 3rd person singular: gives"
+309,difícil,"difficult, hard",adjective,dee-FEE-see-oo,Este exercício é muito difícil.,This exercise is very difficult.,
+310,forma,"form, shape, way",noun,FOHR-ma,Essa é a melhor forma de aprender.,This is the best way to learn.,
+311,contra,"against, versus",preposition,KOHN-tra,Eu sou contra essa ideia.,I am against this idea.,
+312,matar,to kill,verb,ma-TAH,Ele quer matar o tempo.,He wants to kill time.,
+313,semana,week,noun,seh-MA-na,Tenho uma reunião na próxima semana.,I have a meeting next week.,
+314,dizendo,saying,verb,dee-ZEN-doo,O que você está dizendo?,What are you saying?,gerund form of dizer
+315,perto,"near, close",adverb,PEHR-too,O mercado fica perto de casa.,The market is near my house.,
+316,demais,"too much, very, excess",adverb,de-MAH-ees,Isso é difícil demais para mim.,This is too hard for me.,
+317,entrar,"to enter, to go in, to come in",verb,en-TRAHR,Pode entrar na sala agora.,You can go into the room now.,
+318,esses,those,pronoun,EH-sees,Esses livros são meus.,Those books are mine.,refers to objects near the person being spoken to
+319,deu,"gave, happened, worked out",verb,DEH-oo,Ele me deu um presente.,He gave me a gift.,"past tense of dar, 3rd person"
+320,achei,"found, thought",verb,ah-SHEH-ee,Eu achei as minhas chaves.,I found my keys.,"past tense of achar, 1st person"
+321,deixe,"let, leave, allow",verb,DEY-shee,Deixe isso em cima da mesa.,Leave that on the table.,imperative or subjunctive of deixar
+322,vejo,"see, watch",verb,VEH-joo,Eu vejo você amanhã.,I see you tomorrow.,"present tense of ver, 1st person"
+323,polícia,police,noun,po-LEE-see-ah,A polícia chegou rápido.,The police arrived quickly.,
+324,espero,"hope, wait",verb,es-PEH-roo,Eu espero que você venha.,I hope that you come.,"from esperar, 1st person singular"
+325,sido,been,verb,SEE-doo,Ele tem sido muito gentil.,He has been very kind.,past participle of ser
+326,juntos,together,adjective,JOON-toos,Nós vamos juntos ao cinema.,We are going to the cinema together.,
+327,ajuda,help,noun,ah-JOO-dah,Preciso de uma ajuda aqui.,I need some help here.,
+328,ano,year,noun,AH-noo,Este ano foi muito bom.,This year was very good.,
+329,caminho,"path, way",noun,kah-MEE-nyoo,Este é o caminho certo.,This is the right path.,
+330,nisso,"in that, about that",pronoun,NEE-soo,Não acredito nisso.,I do not believe in that.,contraction of em + isso
+331,elas,they,pronoun,EH-lahz,Elas vão ao cinema hoje.,They are going to the cinema today.,
+332,quiser,want,verb,kee-ZEHR,"Se você quiser, eu ajudo.","If you want, I will help.",future subjunctive of querer
+333,crianças,children,noun,kree-AHNG-sahz,As crianças estão brincando lá fora.,The children are playing outside.,
+334,manhã,"morning, tomorrow",noun,mah-NYAH,Eu acordo cedo toda manhã.,I wake up early every morning.,
+335,for,"be, go",verb,FOHR,"Se for verdade, estou surpreso.","If it is true, I am surprised.",future subjunctive of ser or ir
+336,aquela,that,pronoun,ah-KEH-lah,Aquela casa é muito bonita.,That house is very beautiful.,
+337,sorte,luck,noun,SOHR-chee,Boa sorte no seu novo emprego.,Good luck with your new job.,
+338,morte,death,noun,MOHR-chee,Ele tem medo da morte.,He is afraid of death.,
+339,pensar,to think,verb,pen-SAHR,Eu preciso pensar sobre isso.,I need to think about this.,
+340,papai,"dad, daddy",noun,pa-PAI,O papai chegou em casa.,Dad arrived home.,
+341,aos,to the,contraction,OWZ,Vou aos jogos hoje.,I am going to the games today.,contraction of a + os
+342,ali,"there, over there",adverb,ah-LEE,Ele mora ali.,He lives over there.,
+343,veja,"see, look",verb,VEH-zhah,Veja isso aqui.,Look at this here.,imperative of ver
+344,fica,"stays, is",verb,FEE-kah,A casa fica ali.,The house is over there.,
+345,teve,had,verb,TEH-vee,Ele teve um problema.,He had a problem.,past tense of ter
+346,quarto,"room, fourth",noun,KWAHR-too,Eu vou para o meu quarto.,I am going to my room.,
+347,levar,"take, carry, lead",verb,le-VAR,Posso levar você para casa?,Can I take you home?,
+348,filha,daughter,noun,FEE-lya,Minha filha está na escola.,My daughter is at school.,
+349,feito,"done, made",adjective,FEY-too,O trabalho está feito.,The work is done.,past participle of fazer
+350,minutos,minutes,noun,mi-NOO-toos,Vou esperar cinco minutos.,I will wait for five minutes.,
+351,morto,dead,adjective,MOR-too,O celular está morto.,The phone is dead.,
+352,porta,door,noun,POR-ta,"Feche a porta, por favor.","Close the door, please.",
+353,tive,had,verb,TEE-vee,Eu tive um dia longo.,I had a long day.,"verb ter, 1st person singular past"
+354,entendo,understand,verb,en-TEN-doo,Eu não entendo isso.,I do not understand this.,"verb entender, 1st person present"
+355,cima,"top, above, up",adverb,SEE-ma,O gato está em cima da mesa.,The cat is on the table.,
+356,acabou,"finished, ended, over",verb,a-ka-BOO,O filme já acabou.,The movie is already over.,"verb acabar, 3rd person past"
+357,tá,"okay, is, are",contraction,TAH,Tá tudo bem com você?,Is everything okay with you?,contraction of está
+358,chegar,"to arrive, to reach",verb,shee-GAH,Que horas você vai chegar?,What time will you arrive?,
+359,num,"in a, in one",contraction,NOONG,Eu moro num prédio novo.,I live in a new building.,contraction of em + um
+360,veio,came,verb,VAY-oo,Ele veio de ônibus hoje.,He came by bus today.,"verb vir, 3rd person past"
+361,água,water,noun,AH-gwa,Eu quero um copo de água.,I want a glass of water.,
+362,mesma,"same, herself, itself",adjective,MEZ-ma,Nós moramos na mesma rua.,We live on the same street.,
+363,dê,give,verb,DEE,Espero que ele dê o presente.,I hope he gives the gift.,subjunctive of dar
+364,significa,"means, signifies",verb,sig-nee-FEE-ka,O que isso significa?,What does this mean?,
+365,teria,would have,verb,te-REE-ah,Eu teria feito isso antes.,I would have done this before.,conditional of ter
+366,pronto,"ready, done",adjective,PRON-too,O jantar está pronto.,Dinner is ready.,
+367,esposa,wife,noun,es-PO-za,Minha esposa trabalha muito.,My wife works a lot.,
+368,vir,to come,verb,VEER,Você vai vir amanhã?,Are you going to come tomorrow?,
+369,acredito,I believe,verb,a-kre-DEE-too,Eu acredito em você.,I believe in you.,
+370,ouvir,"to hear, to listen",verb,o-VEER,Gosto de ouvir música.,I like to listen to music.,
+371,gosta,likes,verb,GOS-ta,Ela gosta de café.,She likes coffee.,"verb gostar, 3rd person singular"
+372,morrer,to die,verb,mo-HEH,Não quero morrer agora.,I do not want to die now.,
+373,nossos,our,pronoun,NOH-soos,Estes são nossos amigos.,These are our friends.,
+374,olhos,eyes,noun,OH-yoos,Ele tem olhos azuis.,He has blue eyes.,
+375,garoto,boy,noun,ga-ROH-too,Aquele garoto é muito inteligente.,That boy is very intelligent.,
+376,última,last,adjective,UL-chee-ma,Esta é a última chance.,This is the last chance.,
+377,coração,heart,noun,ko-ra-SOWNG,Meu coração está batendo forte.,My heart is beating fast.,
+378,contar,"to tell, to count",verb,kohn-TAH,Preciso contar uma novidade.,I need to tell some news.,
+379,importante,important,adjective,im-por-TAHN-chee,Isso é muito importante para mim.,This is very important to me.,
+380,jogo,"game, match",noun,ZHOO-goo,Vamos assistir ao jogo hoje?,Shall we watch the game today?,
+381,acontecendo,happening,verb,ah-kon-teh-SEN-doo,O que está acontecendo aqui?,What is happening here?,gerund of acontecer
+382,razão,"reason, right",noun,ha-ZOWNG,Você tem razão sobre isso.,You are right about that.,
+383,mãos,hands,noun,MOWNGS,Lave as suas mãos agora.,Wash your hands now.,
+384,devo,"must, should, owe",verb,DEH-voo,O que eu devo fazer agora?,What should I do now?,"verb dever, 1st person singular"
+385,ideia,idea,noun,ee-DEH-ah,Essa é uma ótima ideia.,That is a great idea.,
+386,consigo,"can, manage",verb,kon-SEE-goo,Eu não consigo abrir isto.,I cannot open this.,"verb conseguir, 1st person singular"
+387,idiota,"idiot, moron",noun,ee-jee-OH-tah,Ele é um idiota.,He is an idiot.,
+388,passar,"to pass, to spend, to stop by",verb,pah-SSAHR,Vou passar na sua casa.,I will stop by your house.,
+389,havia,"there was, there were",verb,ah-VAH-ee-ah,Havia muitas pessoas lá.,There were many people there.,imperfect tense of haver
+390,problemas,problems,noun,proh-BLEH-mahs,Eu tenho muitos problemas.,I have many problems.,
+391,parar,to stop,verb,pah-RAHR,O carro vai parar ali.,The car will stop there.,
+392,senhora,"ma'am, lady, Mrs",noun,see-NYOH-rah,"Com licença, senhora.","Excuse me, ma'am.",
+393,fim,end,noun,feem,Este é o fim.,This is the end.,
+394,corpo,body,noun,KOHR-poo,Eu cuido do meu corpo.,I take care of my body.,
+395,chefe,"boss, manager",noun,SHE-fe,O meu chefe é muito legal.,My boss is very cool.,
+396,poder,"power, ability",noun,po-DEHR,Eu tenho o poder de escolher.,I have the power to choose.,
+397,mamãe,"mom, mommy",noun,ma-MAH-ee,A mamãe está na cozinha.,Mom is in the kitchen.,
+398,ia,"was going, used to go",verb,EE-ah,Eu ia viajar amanhã.,I was going to travel tomorrow.,"imperfect of ir, 1st or 3rd person"
+399,cuidado,"care, caution","noun, interjection",koo-ee-DAH-doo,Cuidado com o cachorro bravo.,Watch out for the angry dog.,
+400,começar,"to start, to begin",verb,koo-meh-SAHR,Vamos começar a aula agora.,Let's start the class now.,
+401,espera,wait,verb,es-PEH-rah,Ele espera o ônibus todo dia.,He waits for the bus every day.,present tense of esperar
+402,ficou,"stayed, became",verb,fee-KOH,O tempo ficou frio hoje.,The weather became cold today.,past tense of ficar
+403,conta,"bill, account, count",noun,CON-tah,Você pode pagar a conta?,Can you pay the bill?,
+404,exatamente,exactly,adverb,eh-zah-tah-MEN-chee,É exatamente isso que eu quero.,That is exactly what I want.,
+405,arma,"weapon, gun",noun,AR-mah,A polícia encontrou uma arma.,The police found a weapon.,
+406,longe,"far, distant",adverb,LOHN-jee,A casa dele é muito longe.,His house is very far.,
+407,escola,school,noun,es-KOH-lah,As crianças vão para a escola.,The children go to school.,
+408,tentar,"to try, to attempt",verb,ten-TAH,Você precisa tentar de novo.,You need to try again.,
+409,pois,"because, since, for",conjunction,POY-ss,"Eu não fui, pois estava cansado.",I did not go because I was tired.,often used as because
+410,terra,"earth, ground, land",noun,TEH-hah,Ele caiu no chão de terra.,He fell on the dirt ground.,
+411,droga,"drug, damn",noun,DROO-gah,"Que droga, esqueci minha chave.","Damn, I forgot my key.",also used as an exclamation like darn
+412,ontem,yesterday,adverb,ON-teem,Eu não fui trabalhar ontem.,I did not go to work yesterday.,
+413,pensando,thinking,verb,pen-SAWN-doo,Estou pensando em viajar.,I am thinking about traveling.,gerund of pensar
+414,única,"only, unique",adjective,OO-nee-kah,Essa é a única opção.,This is the only option.,
+415,devia,"should, ought to",verb,de-VEE-ah,Você devia descansar mais.,You should rest more.,imperfect tense of dever
+416,sendo,being,verb,SEEN-doo,Ele está sendo muito gentil.,He is being very kind.,gerund of ser
+417,causa,"cause, reason",noun,KOW-zah,Qual é a causa do problema?,What is the cause of the problem?,
+418,guerra,war,noun,GEH-hah,Eles não querem uma guerra.,They do not want a war.,
+419,chance,"chance, opportunity",noun,SHAN-ssi,Eu quero uma chance.,I want a chance.,
+420,usar,"to use, to wear",verb,oo-ZAH,Posso usar seu telefone?,Can I use your phone?,
+421,marido,husband,noun,mah-REE-doo,Meu marido está trabalhando.,My husband is working.,
+422,mão,hand,noun,MOWNG,Dê-me a mão.,Give me your hand.,
+423,tal,"such, like that",adjective,TAW,Não fale tal coisa.,Do not say such a thing.,
+424,numa,in a,contraction,NOO-mah,Moro numa casa grande.,I live in a big house.,contraction of em + uma
+425,trabalhar,to work,verb,trah-bah-LYAR,Tenho que trabalhar hoje.,I have to work today.,
+426,sangue,blood,noun,SANG-gee,Ele perdeu muito sangue.,He lost a lot of blood.,
+427,música,"music, song",noun,MOO-zee-kah,Eu adoro ouvir música.,I love listening to music.,
+428,esperar,"to wait, to hope",verb,es-peh-HAH,Você pode esperar um pouco?,Can you wait a little?,
+429,querem,they want,verb,KEH-reeng,Eles querem ir embora.,They want to leave.,"verb querer, 3rd person plural present"
+430,uns,"some, a few",determiner,oongz,Eu tenho uns amigos aqui.,I have some friends here.,
+431,nenhuma,"none, not any",pronoun,neeng-GOO-mah,Não tenho nenhuma dúvida.,I do not have any doubts.,
+432,tivesse,had,verb,chee-VEH-see,"Se eu tivesse dinheiro, viajaria.","If I had money, I would travel.","verb ter, imperfect subjunctive"
+433,digo,"I say, I tell",verb,DEE-goo,Eu digo a verdade.,I tell the truth.,"verb dizer, 1st person singular present"
+434,estranho,"strange, weird",adjective,es-TRAH-nyoo,Isso é muito estranho.,This is very strange.,
+435,maior,"bigger, largest, greatest",adjective,ma-YOHR,Ele é o maior da turma.,He is the biggest in the class.,
+436,velho,old,adjective,VEL-yoo,Meu carro é muito velho.,My car is very old.,
+437,faço,"I do, I make",verb,FA-soo,Eu faço o jantar hoje.,I make dinner today.,"verb fazer, 1st person singular present"
+438,boca,mouth,noun,BOH-ka,Ela abriu a boca para falar.,She opened her mouth to speak.,
+439,houve,"there was, happened",verb,OH-vee,Houve um problema no trânsito.,There was a problem in traffic.,"verb haver, past tense"
+440,festa,party,noun,FES-ta,Vamos para uma festa hoje.,We are going to a party today.,
+441,estavam,"they were, you all were",verb,es-TA-vawn,Eles estavam muito cansados.,They were very tired.,"verb estar, 3rd person plural past"
+442,fala,"speaks, talk",verb,FA-la,Ela fala português muito bem.,She speaks Portuguese very well.,"verb falar, 3rd person singular present"
+443,mulheres,women,noun,moo-YEH-deez,As mulheres estão conversando.,The women are talking.,plural of mulher
+444,conhece,"knows, meets",verb,ko-NYEH-see,Ele conhece este lugar.,He knows this place.,"verb conhecer, 3rd person singular"
+445,ouvi,heard,verb,oh-VEE,Eu ouvi um barulho estranho.,I heard a strange noise.,"verb ouvir, 1st person past"
+446,tirar,"to remove, to take off, to take out",verb,tee-RAHR,Pode tirar o casaco.,You can take off the coat.,
+447,esperando,waiting,verb,es-pee-RAHN-doo,Estou esperando você aqui.,I am waiting for you here.,gerund of esperar
+448,podia,"could, was able to",verb,po-DEE-ah,Eu não podia sair ontem.,I could not go out yesterday.,"verb poder, imperfect past"
+449,licença,"permission, excuse me",noun,lee-SEN-sah,"Com licença, posso passar?","Excuse me, can I pass?",
+450,capitão,captain,noun,kah-pee-TOW,O capitão chegou agora.,The captain arrived just now.,
+451,preocupe,"worry, concern",verb,pre-o-KOO-pee,Não se preocupe com isso.,Don't worry about that.,subjunctive or imperative form of preocupar
+452,comer,eat,verb,ko-MEH,Eu preciso comer agora.,I need to eat now.,
+453,fácil,easy,adjective,FA-see-w,Isso é muito fácil.,That is very easy.,
+454,deixa,"let, leave",verb,DAY-sha,Deixa eu falar com ele.,Let me talk to him.,
+455,novamente,again,adverb,no-va-MEN-chee,Vamos tentar novamente.,Let us try again.,
+456,além,"beyond, besides, furthermore",preposition,a-LEN,"Além disso, ele é legal.","Besides that, he is nice.",
+457,irmã,sister,noun,eer-MA,Minha irmã estuda muito.,My sister studies a lot.,
+458,meses,months,noun,MEH-zis,Faz dois meses que não o vejo.,It has been two months since I saw him.,
+459,eram,were,verb,EH-rahn,Eles eram amigos na escola.,They were friends in school.,"verb ser, imperfect, 3rd person plural"
+460,suficiente,"enough, sufficient",adjective,soo-fee-chee-EN-chee,Isso é suficiente para mim.,This is enough for me.,
+461,pais,parents,noun,pa-EES,Meus pais moram em São Paulo.,My parents live in São Paulo.,
+462,segundo,"second, according to",preposition / adjective,seh-GOON-doo,"Segundo ele, vai chover hoje.","According to him, it will rain today.",
+463,sabemos,we know,verb,sa-BEH-moos,Nós sabemos a verdade.,We know the truth.,
+464,muitas,"many, a lot of",adjective,MOO-ee-tahs,Comprei muitas frutas hoje.,I bought many fruits today.,
+465,cinco,five,numeral,SEEN-koo,Tenho cinco reais na carteira.,I have five reais in my wallet.,
+466,bebê,baby,noun,beh-BEH,O bebê dorme no berço.,The baby sleeps in the crib.,
+467,matou,killed,verb,ma-TOO,Ele matou a barata.,He killed the cockroach.,past tense of matar
+468,querido,"dear, beloved",adjective,keh-REE-doo,Você é muito querido.,You are very dear.,
+469,muita,"much, a lot of",adjective,MOO-ee-tah,Tem muita gente aqui.,There are a lot of people here.,
+470,saia,"skirt, leave","noun, verb",SAH-yah,Ela comprou uma saia nova.,She bought a new skirt.,also verb imperative of sair
+471,muitos,"many, a lot of",adjective,MOO-ee-toos,Muitos amigos vieram hoje.,Many friends came today.,
+472,número,number,noun,NOO-meh-roo,Qual é o seu número?,What is your number?,
+473,vê,"sees, watches",verb,VEE,Ele vê tudo.,He sees everything.,"verb ver, 3rd person singular"
+474,deixou,"left, let, allowed",verb,day-SHOO,Ele deixou a chave na mesa.,He left the key on the table.,past tense of deixar
+475,conseguir,"get, manage, achieve",verb,con-seh-GEER,Eu preciso conseguir um emprego novo.,I need to get a new job.,
+476,lembra,"remember, reminds",verb,LEM-brah,Você lembra do meu nome?,Do you remember my name?,
+477,dessa,"of this, from this",contraction,DESS-ah,Eu não gosto dessa ideia.,I do not like this idea.,contraction of de + essa
+478,morreu,died,verb,moh-HEW,O cachorro morreu ontem.,The dog died yesterday.,
+479,tomar,"take, drink",verb,toh-MAH,Vamos tomar um café agora?,Shall we have a coffee now?,
+480,bastante,"enough, plenty, a lot",adverb,bass-TAHN-chee,Ela comeu bastante hoje.,She ate a lot today.,
+481,neste,in this,contraction,NES-chee,Estou pensando neste problema agora.,I am thinking about this problem now.,contraction of em + este
+482,maneira,"way, manner, method",noun,ma-NAY-ra,Essa é a melhor maneira de fazer isso.,That is the best way to do it.,
+483,quatro,four,numeral,KWA-troo,Tenho quatro irmãos.,I have four brothers.,
+484,filhos,"children, sons",noun,FEE-lyoos,Meus filhos estão na escola.,My children are at school.,
+485,acontecer,"to happen, to occur",verb,a-kon-te-SEH,O que vai acontecer hoje?,What is going to happen today?,
+486,criança,"child, kid",noun,kree-OWNG-sa,A criança está brincando.,The child is playing.,
+487,dormir,to sleep,verb,dor-MEER,Preciso dormir cedo hoje.,I need to sleep early today.,
+488,durante,"during, for",preposition,doo-RAHN-chee,Ele falou durante a reunião.,He spoke during the meeting.,
+489,possa,"can, may",verb,PO-sah,Espero que você possa vir.,I hope you can come.,subjunctive of poder
+490,desse,"of that, about that",contraction,DEH-see,Não gosto desse livro.,I do not like that book.,contraction of de + esse
+491,vindo,coming,verb,VEEN-doo,Ele está vindo agora.,He is coming now.,gerund of vir
+492,certa,"certain, right, sure",adjective,SEHR-tah,Essa é a resposta certa.,This is the right answer.,
+493,café,"coffee, breakfast",noun,kah-FEH,"Eu quero um café, por favor.","I want a coffee, please.",
+494,possível,possible,adjective,po-SEE-vee-oo,Isso não é possível.,That is not possible.,
+495,casamento,"wedding, marriage",noun,kah-zah-MEEN-too,O casamento será sábado.,The wedding will be Saturday.,
+496,irá,will go,verb,ee-RAH,Ele irá viajar amanhã.,He will travel tomorrow.,future tense of ir
+497,acordo,"agreement, deal",noun,ah-KOR-doo,Nós fizemos um acordo.,We made a deal.,
+498,quis,wanted,verb,KEES,Ele não quis ir.,He did not want to go.,past tense of querer
+499,equipe,"team, staff",noun,ee-KEE-pee,A equipe é muito boa.,The team is very good.,
+500,conheço,know,verb,ko-NYEH-soo,Eu conheço esse lugar.,I know this place.,1st person of conhecer
+501,ruim,bad,adjective,hoo-EEM,O filme é muito ruim.,The movie is very bad.,
+502,culpa,"fault, blame",noun,KOOL-pah,A culpa não foi minha.,The fault was not mine.,
+503,jantar,"dinner, to dine",noun/verb,jan-TAHR,Vamos jantar fora hoje?,Shall we eat dinner out today?,
+504,provavelmente,probably,adverb,pro-vah-vew-MEN-chee,Ele provavelmente vai chegar cedo.,He will probably arrive early.,

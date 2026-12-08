@@ -1,0 +1,5042 @@
+[
+ {
+  "rank": 1,
+  "word": "que",
+  "english": "that, what, than",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "kee",
+  "example_pt": "O que você quer comer?",
+  "example_en": "What do you want to eat?",
+  "note": "also used as a pronoun: what, which"
+ },
+ {
+  "rank": 2,
+  "word": "não",
+  "english": "no, not",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "nowng",
+  "example_pt": "Eu não tenho tempo hoje.",
+  "example_en": "I don't have time today.",
+  "note": ""
+ },
+ {
+  "rank": 3,
+  "word": "o",
+  "english": "the, him, it",
+  "part_of_speech": "article",
+  "pronunciation_hint": "oo",
+  "example_pt": "O carro está na garagem.",
+  "example_en": "The car is in the garage.",
+  "note": "masculine singular; also pronoun"
+ },
+ {
+  "rank": 4,
+  "word": "de",
+  "english": "of, from, about",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "jee",
+  "example_pt": "Eu sou de São Paulo.",
+  "example_en": "I am from São Paulo.",
+  "note": ""
+ },
+ {
+  "rank": 5,
+  "word": "a",
+  "english": "the, to, her",
+  "part_of_speech": "article",
+  "pronunciation_hint": "ah",
+  "example_pt": "A casa é muito bonita.",
+  "example_en": "The house is very pretty.",
+  "note": "feminine singular; also preposition and pronoun"
+ },
+ {
+  "rank": 6,
+  "word": "é",
+  "english": "is, are, yes",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "EH",
+  "example_pt": "Ele é meu melhor amigo.",
+  "example_en": "He is my best friend.",
+  "note": "verb ser, 3rd person singular: is"
+ },
+ {
+  "rank": 7,
+  "word": "você",
+  "english": "you",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "voh-SEH",
+  "example_pt": "Você quer tomar um café?",
+  "example_en": "Do you want to have a coffee?",
+  "note": "singular, used in most of Brazil"
+ },
+ {
+  "rank": 8,
+  "word": "e",
+  "english": "and",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "ee",
+  "example_pt": "Eu gosto de arroz e feijão.",
+  "example_en": "I like rice and beans.",
+  "note": ""
+ },
+ {
+  "rank": 9,
+  "word": "eu",
+  "english": "I",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-oo",
+  "example_pt": "Eu moro no Brasil.",
+  "example_en": "I live in Brazil.",
+  "note": ""
+ },
+ {
+  "rank": 10,
+  "word": "um",
+  "english": "a, an, one",
+  "part_of_speech": "article",
+  "pronunciation_hint": "oong",
+  "example_pt": "Eu preciso de um favor.",
+  "example_en": "I need a favor.",
+  "note": "masculine singular; also numeral"
+ },
+ {
+  "rank": 11,
+  "word": "para",
+  "english": "for, to, toward",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "PAH-rah",
+  "example_pt": "Isso é para você.",
+  "example_en": "This is for you.",
+  "note": "often shortened to pra in speech"
+ },
+ {
+  "rank": 12,
+  "word": "está",
+  "english": "is, are",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TAH",
+  "example_pt": "Ela está muito feliz hoje.",
+  "example_en": "She is very happy today.",
+  "note": "verb estar, 3rd person: temporary state or location"
+ },
+ {
+  "rank": 13,
+  "word": "uma",
+  "english": "a, an, one",
+  "part_of_speech": "article",
+  "pronunciation_hint": "OO-mah",
+  "example_pt": "Tenho uma pergunta para você.",
+  "example_en": "I have a question for you.",
+  "note": "feminine singular; also numeral"
+ },
+ {
+  "rank": 14,
+  "word": "se",
+  "english": "if, oneself, each other",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "see",
+  "example_pt": "Se chover, eu fico em casa.",
+  "example_en": "If it rains, I'll stay home.",
+  "note": "also reflexive pronoun"
+ },
+ {
+  "rank": 15,
+  "word": "com",
+  "english": "with",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "kohng",
+  "example_pt": "Vou ao cinema com meus amigos.",
+  "example_en": "I'm going to the movies with my friends.",
+  "note": ""
+ },
+ {
+  "rank": 16,
+  "word": "por",
+  "english": "by, for, through",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "pohr",
+  "example_pt": "Obrigado por tudo!",
+  "example_en": "Thanks for everything!",
+  "note": ""
+ },
+ {
+  "rank": 17,
+  "word": "ele",
+  "english": "he, it",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-lee",
+  "example_pt": "Ele trabalha no centro.",
+  "example_en": "He works downtown.",
+  "note": ""
+ },
+ {
+  "rank": 18,
+  "word": "isso",
+  "english": "that, this",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EE-soo",
+  "example_pt": "Isso é muito importante.",
+  "example_en": "That is very important.",
+  "note": "refers to things or ideas"
+ },
+ {
+  "rank": 19,
+  "word": "em",
+  "english": "in, on, at",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "eng",
+  "example_pt": "Estou em casa agora.",
+  "example_en": "I am at home now.",
+  "note": ""
+ },
+ {
+  "rank": 20,
+  "word": "do",
+  "english": "of the, from the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "doo",
+  "example_pt": "Gosto muito do clima aqui.",
+  "example_en": "I really like the weather here.",
+  "note": "contraction of de + o"
+ },
+ {
+  "rank": 21,
+  "word": "me",
+  "english": "me, to me, myself",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "mee",
+  "example_pt": "Você pode me ajudar?",
+  "example_en": "Can you help me?",
+  "note": ""
+ },
+ {
+  "rank": 22,
+  "word": "mas",
+  "english": "but",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "mahs",
+  "example_pt": "Quero ir, mas estou cansado.",
+  "example_en": "I want to go, but I'm tired.",
+  "note": ""
+ },
+ {
+  "rank": 23,
+  "word": "como",
+  "english": "how, like, as",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "KOH-moo",
+  "example_pt": "Como você está hoje?",
+  "example_en": "How are you today?",
+  "note": "also verb comer, 1st person: I eat"
+ },
+ {
+  "rank": 24,
+  "word": "bem",
+  "english": "well, very, good",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "beng",
+  "example_pt": "Tudo bem com você?",
+  "example_en": "Is everything good with you?",
+  "note": ""
+ },
+ {
+  "rank": 25,
+  "word": "da",
+  "english": "of the, from the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "dah",
+  "example_pt": "A cor da camisa é azul.",
+  "example_en": "The color of the shirt is blue.",
+  "note": "contraction of de + a"
+ },
+ {
+  "rank": 26,
+  "word": "no",
+  "english": "in the, at the, on the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "NOO",
+  "example_pt": "Estou no cinema.",
+  "example_en": "I'm at the movies.",
+  "note": "contraction of em + o"
+ },
+ {
+  "rank": 27,
+  "word": "os",
+  "english": "the",
+  "part_of_speech": "article",
+  "pronunciation_hint": "OOS",
+  "example_pt": "Os meninos brincam.",
+  "example_en": "The boys play.",
+  "note": "masculine plural article"
+ },
+ {
+  "rank": 28,
+  "word": "ela",
+  "english": "she",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-la",
+  "example_pt": "Ela está aqui.",
+  "example_en": "She is here.",
+  "note": "subject pronoun"
+ },
+ {
+  "rank": 29,
+  "word": "na",
+  "english": "in the, at the, on the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "NAH",
+  "example_pt": "Vou na praia.",
+  "example_en": "I'm going to the beach.",
+  "note": "contraction of em + a"
+ },
+ {
+  "rank": 30,
+  "word": "sim",
+  "english": "yes",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "SEENG",
+  "example_pt": "Sim, eu quero.",
+  "example_en": "Yes, I want.",
+  "note": ""
+ },
+ {
+  "rank": 31,
+  "word": "aqui",
+  "english": "here",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ah-KEE",
+  "example_pt": "Fique aqui.",
+  "example_en": "Stay here.",
+  "note": ""
+ },
+ {
+  "rank": 32,
+  "word": "mais",
+  "english": "more, plus",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "MAHYS",
+  "example_pt": "Quero mais água.",
+  "example_en": "I want more water.",
+  "note": ""
+ },
+ {
+  "rank": 33,
+  "word": "tem",
+  "english": "has",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TENG",
+  "example_pt": "Ele tem um carro.",
+  "example_en": "He has a car.",
+  "note": "verb ter third person singular has"
+ },
+ {
+  "rank": 34,
+  "word": "meu",
+  "english": "my",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "ME-oo",
+  "example_pt": "Este é meu livro.",
+  "example_en": "This is my book.",
+  "note": "masculine singular possessive"
+ },
+ {
+  "rank": 35,
+  "word": "seu",
+  "english": "your, his, her",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "SE-oo",
+  "example_pt": "Este é seu caderno.",
+  "example_en": "This is your notebook.",
+  "note": "formal your or his or her"
+ },
+ {
+  "rank": 36,
+  "word": "muito",
+  "english": "very, much, a lot",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "MWE-too",
+  "example_pt": "Eu gosto muito disso.",
+  "example_en": "I like this very much.",
+  "note": "very, much, or a lot depending on context"
+ },
+ {
+  "rank": 37,
+  "word": "foi",
+  "english": "was, went",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FOY",
+  "example_pt": "Ela foi ao cinema.",
+  "example_en": "She went to the movies.",
+  "note": "verb ser or ir preterite was or went"
+ },
+ {
+  "rank": 38,
+  "word": "as",
+  "english": "the",
+  "part_of_speech": "article",
+  "pronunciation_hint": "AZ",
+  "example_pt": "Eu vejo as flores.",
+  "example_en": "I see the flowers.",
+  "note": "feminine plural definite article"
+ },
+ {
+  "rank": 39,
+  "word": "vai",
+  "english": "goes",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VY",
+  "example_pt": "Ele vai à escola.",
+  "example_en": "He goes to school.",
+  "note": "verb ir third person present goes"
+ },
+ {
+  "rank": 40,
+  "word": "sua",
+  "english": "your, his, her",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "SU-ah",
+  "example_pt": "Onde está sua chave?",
+  "example_en": "Where is your key?",
+  "note": "feminine singular possessive"
+ },
+ {
+  "rank": 41,
+  "word": "estou",
+  "english": "I am",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TOO",
+  "example_pt": "Ele sabe que estou aqui.",
+  "example_en": "He knows I am here.",
+  "note": "verb estar, 1st person singular: I am"
+ },
+ {
+  "rank": 42,
+  "word": "vamos",
+  "english": "let's go, we go",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VA-moos",
+  "example_pt": "Acho que vamos sair.",
+  "example_en": "I think we're going out.",
+  "note": "verb ir, 1st person plural: let's go, we go"
+ },
+ {
+  "rank": 43,
+  "word": "tudo",
+  "english": "everything, all",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "TOO-doo",
+  "example_pt": "Quero tudo isso.",
+  "example_en": "I want all this.",
+  "note": ""
+ },
+ {
+  "rank": 44,
+  "word": "minha",
+  "english": "my",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MEE-nya",
+  "example_pt": "Onde está minha chave?",
+  "example_en": "Where is my key?",
+  "note": "feminine singular of meu"
+ },
+ {
+  "rank": 45,
+  "word": "só",
+  "english": "only, just",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "SOH",
+  "example_pt": "Você quer só isso?",
+  "example_en": "You only want this?",
+  "note": ""
+ },
+ {
+  "rank": 46,
+  "word": "então",
+  "english": "then, so",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "en-TAH-oo",
+  "example_pt": "Fale então comigo.",
+  "example_en": "Then talk to me.",
+  "note": ""
+ },
+ {
+  "rank": 47,
+  "word": "pode",
+  "english": "can, is able to",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "POH-jee",
+  "example_pt": "Você pode ajudar?",
+  "example_en": "Can you help?",
+  "note": "verb poder, 3rd person singular: can"
+ },
+ {
+  "rank": 48,
+  "word": "agora",
+  "english": "now",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ah-GOH-rah",
+  "example_pt": "Vou sair agora.",
+  "example_en": "I'm leaving now.",
+  "note": ""
+ },
+ {
+  "rank": 49,
+  "word": "vou",
+  "english": "go, will",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VOH",
+  "example_pt": "Eu vou ao mercado hoje.",
+  "example_en": "I am going to the market today.",
+  "note": "1st person singular of ir"
+ },
+ {
+  "rank": 50,
+  "word": "ser",
+  "english": "to be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SEH-rr",
+  "example_pt": "Quero ser feliz aqui.",
+  "example_en": "I want to be happy here.",
+  "note": "infinitive form"
+ },
+ {
+  "rank": 51,
+  "word": "quando",
+  "english": "when",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "kwun-DOO",
+  "example_pt": "Quando você chega em casa?",
+  "example_en": "When do you arrive home?",
+  "note": ""
+ },
+ {
+  "rank": 52,
+  "word": "fazer",
+  "english": "to do, to make",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "fa-ZEH-rr",
+  "example_pt": "Preciso fazer o almoço agora.",
+  "example_en": "I need to make lunch now.",
+  "note": ""
+ },
+ {
+  "rank": 53,
+  "word": "sei",
+  "english": "I know",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SAY",
+  "example_pt": "Eu não sei a resposta.",
+  "example_en": "I do not know the answer.",
+  "note": "1st person singular of saber"
+ },
+ {
+  "rank": 54,
+  "word": "eles",
+  "english": "they",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-leys",
+  "example_pt": "Eles estão estudando português.",
+  "example_en": "They are studying Portuguese.",
+  "note": ""
+ },
+ {
+  "rank": 55,
+  "word": "nós",
+  "english": "we",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "NAWS",
+  "example_pt": "Nós vamos sair hoje.",
+  "example_en": "We are going out today.",
+  "note": ""
+ },
+ {
+  "rank": 56,
+  "word": "tenho",
+  "english": "I have",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TEN-yoo",
+  "example_pt": "Eu tenho um carro novo.",
+  "example_en": "I have a new car.",
+  "note": "1st person singular of ter"
+ },
+ {
+  "rank": 57,
+  "word": "te",
+  "english": "you, to you",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "tchi",
+  "example_pt": "Eu te amo.",
+  "example_en": "I love you.",
+  "note": "object pronoun for tu"
+ },
+ {
+  "rank": 58,
+  "word": "estava",
+  "english": "was",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TAH-vah",
+  "example_pt": "Ela estava em casa.",
+  "example_en": "She was at home.",
+  "note": "verb estar, 1st or 3rd person singular past"
+ },
+ {
+  "rank": 59,
+  "word": "certo",
+  "english": "right, correct, sure",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "SEH-too",
+  "example_pt": "Isso está certo.",
+  "example_en": "This is correct.",
+  "note": ""
+ },
+ {
+  "rank": 60,
+  "word": "quer",
+  "english": "wants",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "KEH-r",
+  "example_pt": "Ele quer comer.",
+  "example_en": "He wants to eat.",
+  "note": "verb querer, 3rd person singular present"
+ },
+ {
+  "rank": 61,
+  "word": "sabe",
+  "english": "knows",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SAH-bee",
+  "example_pt": "Ele sabe a verdade.",
+  "example_en": "He knows the truth.",
+  "note": "verb saber, 3rd person singular present"
+ },
+ {
+  "rank": 62,
+  "word": "já",
+  "english": "already, now",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "JAH",
+  "example_pt": "Eu já terminei.",
+  "example_en": "I already finished.",
+  "note": ""
+ },
+ {
+  "rank": 63,
+  "word": "era",
+  "english": "was",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "EH-rah",
+  "example_pt": "Era uma vez um rei.",
+  "example_en": "Once upon a time there was a king.",
+  "note": "verb ser, 1st or 3rd person singular past"
+ },
+ {
+  "rank": 64,
+  "word": "nos",
+  "english": "us, to us",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "NOOS",
+  "example_pt": "Ele nos viu.",
+  "example_en": "He saw us.",
+  "note": ""
+ },
+ {
+  "rank": 65,
+  "word": "quem",
+  "english": "who",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "KEM",
+  "example_pt": "Quem é você?",
+  "example_en": "Who are you?",
+  "note": ""
+ },
+ {
+  "rank": 66,
+  "word": "ou",
+  "english": "or",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "OH",
+  "example_pt": "Você quer café ou chá?",
+  "example_en": "Do you want coffee or tea?",
+  "note": ""
+ },
+ {
+  "rank": 67,
+  "word": "ao",
+  "english": "to the, at the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "OW",
+  "example_pt": "Ele foi ao cinema.",
+  "example_en": "He went to the movies.",
+  "note": "contraction of a + o"
+ },
+ {
+  "rank": 68,
+  "word": "nada",
+  "english": "nothing, anything",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "NA-dah",
+  "example_pt": "Não tem nada aqui.",
+  "example_en": "There is nothing here.",
+  "note": ""
+ },
+ {
+  "rank": 69,
+  "word": "disse",
+  "english": "said",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "JEE-seh",
+  "example_pt": "Ele disse a verdade.",
+  "example_en": "He told the truth.",
+  "note": "past tense of dizer, 3rd person singular"
+ },
+ {
+  "rank": 70,
+  "word": "há",
+  "english": "there is, there are, ago",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "AH",
+  "example_pt": "Há muito tempo não nos vemos.",
+  "example_en": "We have not seen each other for a long time.",
+  "note": "form of haver"
+ },
+ {
+  "rank": 71,
+  "word": "lá",
+  "english": "there",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "LAH",
+  "example_pt": "Vamos lá agora.",
+  "example_en": "Let's go there now.",
+  "note": ""
+ },
+ {
+  "rank": 72,
+  "word": "onde",
+  "english": "where",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "OWN-jee",
+  "example_pt": "Onde você mora?",
+  "example_en": "Where do you live?",
+  "note": ""
+ },
+ {
+  "rank": 73,
+  "word": "quero",
+  "english": "want",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "KE-roo",
+  "example_pt": "Eu quero um café.",
+  "example_en": "I want a coffee.",
+  "note": "verb querer, 1st person"
+ },
+ {
+  "rank": 74,
+  "word": "bom",
+  "english": "good, nice",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "bohn",
+  "example_pt": "Tenha um bom dia.",
+  "example_en": "Have a good day.",
+  "note": ""
+ },
+ {
+  "rank": 75,
+  "word": "ter",
+  "english": "have, to have",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "teh-R",
+  "example_pt": "Eu preciso ter paciência.",
+  "example_en": "I need to have patience.",
+  "note": ""
+ },
+ {
+  "rank": 76,
+  "word": "sou",
+  "english": "am",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "soh",
+  "example_pt": "Eu sou brasileiro.",
+  "example_en": "I am Brazilian.",
+  "note": "verb ser, 1st person"
+ },
+ {
+  "rank": 77,
+  "word": "são",
+  "english": "are",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "sah-ohn",
+  "example_pt": "Eles são meus amigos.",
+  "example_en": "They are my friends.",
+  "note": "verb ser, 3rd person plural"
+ },
+ {
+  "rank": 78,
+  "word": "dizer",
+  "english": "say, tell",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "dee-ZEH-R",
+  "example_pt": "O que você quer dizer?",
+  "example_en": "What do you mean?",
+  "note": ""
+ },
+ {
+  "rank": 79,
+  "word": "posso",
+  "english": "can, may",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "POH-soo",
+  "example_pt": "Posso entrar?",
+  "example_en": "Can I come in?",
+  "note": "verb poder, 1st person"
+ },
+ {
+  "rank": 80,
+  "word": "acho",
+  "english": "think, find",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "AH-shoo",
+  "example_pt": "Eu acho que sim.",
+  "example_en": "I think so.",
+  "note": "verb achar, 1st person"
+ },
+ {
+  "rank": 81,
+  "word": "sobre",
+  "english": "about, on, over",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "SOH-bre",
+  "example_pt": "Fale sobre o seu dia.",
+  "example_en": "Talk about your day.",
+  "note": ""
+ },
+ {
+  "rank": 82,
+  "word": "mim",
+  "english": "me",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "MEEM",
+  "example_pt": "Isso é para mim.",
+  "example_en": "This is for me.",
+  "note": ""
+ },
+ {
+  "rank": 83,
+  "word": "porque",
+  "english": "because, why",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "por-KEE",
+  "example_pt": "Não fui porque estava cansado.",
+  "example_en": "I did not go because I was tired.",
+  "note": ""
+ },
+ {
+  "rank": 84,
+  "word": "mesmo",
+  "english": "same, even, really",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MEZ-moo",
+  "example_pt": "Nós temos o mesmo carro.",
+  "example_en": "We have the same car.",
+  "note": ""
+ },
+ {
+  "rank": 85,
+  "word": "coisa",
+  "english": "thing",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "COY-za",
+  "example_pt": "Preciso comprar uma coisa.",
+  "example_en": "I need to buy one thing.",
+  "note": ""
+ },
+ {
+  "rank": 86,
+  "word": "todos",
+  "english": "all, everyone",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "TOH-doos",
+  "example_pt": "Todos estão aqui hoje.",
+  "example_en": "Everyone is here today.",
+  "note": ""
+ },
+ {
+  "rank": 87,
+  "word": "estão",
+  "english": "are",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TOWNG",
+  "example_pt": "Eles estão na escola.",
+  "example_en": "They are at school.",
+  "note": "verb estar, 3rd person plural"
+ },
+ {
+  "rank": 88,
+  "word": "algo",
+  "english": "something",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "AL-goo",
+  "example_pt": "Quero comer algo agora.",
+  "example_en": "I want to eat something now.",
+  "note": ""
+ },
+ {
+  "rank": 89,
+  "word": "até",
+  "english": "until, up to, even",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "a-TEE",
+  "example_pt": "Até amanhã.",
+  "example_en": "See you tomorrow.",
+  "note": ""
+ },
+ {
+  "rank": 90,
+  "word": "tempo",
+  "english": "time, weather",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "TEM-poo",
+  "example_pt": "Não tenho tempo hoje.",
+  "example_en": "I do not have time today.",
+  "note": ""
+ },
+ {
+  "rank": 91,
+  "word": "assim",
+  "english": "like this, so, this way",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "a-SEENG",
+  "example_pt": "Não fale assim.",
+  "example_en": "Do not speak like that.",
+  "note": ""
+ },
+ {
+  "rank": 92,
+  "word": "nunca",
+  "english": "never",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "NOONG-ka",
+  "example_pt": "Eu nunca vi isso.",
+  "example_en": "I have never seen this.",
+  "note": ""
+ },
+ {
+  "rank": 93,
+  "word": "vocês",
+  "english": "you (plural)",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "voo-SEES",
+  "example_pt": "Vocês vão sair?",
+  "example_en": "Are you going out?",
+  "note": ""
+ },
+ {
+  "rank": 94,
+  "word": "esse",
+  "english": "that",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-see",
+  "example_pt": "O que é esse livro?",
+  "example_en": "What is that book?",
+  "note": "Demonstrative pronoun"
+ },
+ {
+  "rank": 95,
+  "word": "casa",
+  "english": "house, home",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KA-za",
+  "example_pt": "Vou para casa agora.",
+  "example_en": "I am going home now.",
+  "note": ""
+ },
+ {
+  "rank": 96,
+  "word": "quê",
+  "english": "what",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "KEH",
+  "example_pt": "Você quer o quê?",
+  "example_en": "What do you want?",
+  "note": "Used at end of sentence or alone"
+ },
+ {
+  "rank": 97,
+  "word": "à",
+  "english": "to the, at the",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "ah",
+  "example_pt": "Vou à praia hoje.",
+  "example_en": "I am going to the beach today.",
+  "note": "contraction of a + a"
+ },
+ {
+  "rank": 98,
+  "word": "ver",
+  "english": "to see, to watch",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "vehr",
+  "example_pt": "Preciso ver esse filme.",
+  "example_en": "I need to see this movie.",
+  "note": "infinitive form"
+ },
+ {
+  "rank": 99,
+  "word": "também",
+  "english": "also, too, as well",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "tam-BENG",
+  "example_pt": "Eu também quero ir.",
+  "example_en": "I also want to go.",
+  "note": ""
+ },
+ {
+  "rank": 100,
+  "word": "pra",
+  "english": "for, to",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "prah",
+  "example_pt": "Isso é pra você.",
+  "example_en": "This is for you.",
+  "note": "colloquial contraction of para"
+ },
+ {
+  "rank": 101,
+  "word": "ainda",
+  "english": "still, yet",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ah-EEN-dah",
+  "example_pt": "Ele ainda não chegou.",
+  "example_en": "He has not arrived yet.",
+  "note": ""
+ },
+ {
+  "rank": 102,
+  "word": "tão",
+  "english": "so, such",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "tawng",
+  "example_pt": "Você é tão gentil.",
+  "example_en": "You are so kind.",
+  "note": ""
+ },
+ {
+  "rank": 103,
+  "word": "dos",
+  "english": "of the, from the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "dohs",
+  "example_pt": "Gosto dos seus olhos.",
+  "example_en": "I like your eyes.",
+  "note": "contraction of de + os"
+ },
+ {
+  "rank": 104,
+  "word": "cara",
+  "english": "guy, face, dude",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "CAH-rah",
+  "example_pt": "Aquele cara é muito legal.",
+  "example_en": "That guy is very nice.",
+  "note": "informal term for a person or face"
+ },
+ {
+  "rank": 105,
+  "word": "favor",
+  "english": "favor",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "fah-VOH",
+  "example_pt": "Faz um favor para mim?",
+  "example_en": "Can you do me a favor?",
+  "note": "often used in por favor"
+ },
+ {
+  "rank": 106,
+  "word": "ir",
+  "english": "to go",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "EE",
+  "example_pt": "Eu preciso ir agora.",
+  "example_en": "I need to go now.",
+  "note": "infinitive form"
+ },
+ {
+  "rank": 107,
+  "word": "melhor",
+  "english": "better, best",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "mew-YOH",
+  "example_pt": "Este é o melhor dia.",
+  "example_en": "This is the best day.",
+  "note": ""
+ },
+ {
+  "rank": 108,
+  "word": "noite",
+  "english": "night, evening",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "NOY-chee",
+  "example_pt": "Boa noite para você.",
+  "example_en": "Good night to you.",
+  "note": ""
+ },
+ {
+  "rank": 109,
+  "word": "sem",
+  "english": "without",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "seng",
+  "example_pt": "Estou sem dinheiro hoje.",
+  "example_en": "I am without money today.",
+  "note": ""
+ },
+ {
+  "rank": 110,
+  "word": "temos",
+  "english": "we have",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TEE-moos",
+  "example_pt": "Nós temos muita sorte.",
+  "example_en": "We have a lot of luck.",
+  "note": "verb ter, 1st person plural"
+ },
+ {
+  "rank": 111,
+  "word": "obrigado",
+  "english": "thank you",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "oh-bree-GAH-doo",
+  "example_pt": "Muito obrigado pela ajuda.",
+  "example_en": "Thank you very much for the help.",
+  "note": "use obrigada if you are female"
+ },
+ {
+  "rank": 112,
+  "word": "dia",
+  "english": "day",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "DJEE-ah",
+  "example_pt": "Tenha um bom dia.",
+  "example_en": "Have a good day.",
+  "note": ""
+ },
+ {
+  "rank": 113,
+  "word": "talvez",
+  "english": "maybe, perhaps",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "taw-VEZ",
+  "example_pt": "Talvez eu vá hoje.",
+  "example_en": "Maybe I will go today.",
+  "note": ""
+ },
+ {
+  "rank": 114,
+  "word": "pai",
+  "english": "father, dad",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "PYE",
+  "example_pt": "Meu pai trabalha muito.",
+  "example_en": "My father works a lot.",
+  "note": ""
+ },
+ {
+  "rank": 115,
+  "word": "estamos",
+  "english": "we are",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TAA-moos",
+  "example_pt": "Nós estamos muito felizes.",
+  "example_en": "We are very happy.",
+  "note": "verb estar, 1st person plural"
+ },
+ {
+  "rank": 116,
+  "word": "esta",
+  "english": "this",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "ES-tah",
+  "example_pt": "Esta casa é linda.",
+  "example_en": "This house is beautiful.",
+  "note": "feminine form of this"
+ },
+ {
+  "rank": 117,
+  "word": "alguém",
+  "english": "someone, somebody",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "aw-GEHNG",
+  "example_pt": "Alguém ligou para você.",
+  "example_en": "Someone called you.",
+  "note": ""
+ },
+ {
+  "rank": 118,
+  "word": "mãe",
+  "english": "mother, mom",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MAA-eyng",
+  "example_pt": "Minha mãe é legal.",
+  "example_en": "My mother is nice.",
+  "note": ""
+ },
+ {
+  "rank": 119,
+  "word": "vida",
+  "english": "life",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "VEE-dah",
+  "example_pt": "A vida é bela.",
+  "example_en": "Life is beautiful.",
+  "note": ""
+ },
+ {
+  "rank": 120,
+  "word": "senhor",
+  "english": "sir, gentleman, lord",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "sen-YOHR",
+  "example_pt": "Sim, senhor.",
+  "example_en": "Yes, sir.",
+  "note": "Formal address for men"
+ },
+ {
+  "rank": 121,
+  "word": "este",
+  "english": "this",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "ES-chee",
+  "example_pt": "Este livro é meu.",
+  "example_en": "This book is mine.",
+  "note": "Masculine singular demonstrative pronoun"
+ },
+ {
+  "rank": 122,
+  "word": "isto",
+  "english": "this",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "IS-too",
+  "example_pt": "O que é isto?",
+  "example_en": "What is this?",
+  "note": "Neutral demonstrative pronoun"
+ },
+ {
+  "rank": 123,
+  "word": "sempre",
+  "english": "always, forever",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "SEM-pree",
+  "example_pt": "Eu sempre estudo aqui.",
+  "example_en": "I always study here.",
+  "note": ""
+ },
+ {
+  "rank": 124,
+  "word": "anos",
+  "english": "years",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "AH-noos",
+  "example_pt": "Tenho vinte anos.",
+  "example_en": "I am twenty years old.",
+  "note": "Plural of ano"
+ },
+ {
+  "rank": 125,
+  "word": "vez",
+  "english": "time, turn, occasion",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "VEZ",
+  "example_pt": "Uma vez por semana.",
+  "example_en": "Once a week.",
+  "note": ""
+ },
+ {
+  "rank": 126,
+  "word": "verdade",
+  "english": "truth, fact",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ver-DAH-jee",
+  "example_pt": "É a pura verdade.",
+  "example_en": "It is the plain truth.",
+  "note": ""
+ },
+ {
+  "rank": 127,
+  "word": "seus",
+  "english": "your, yours",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "SEE-oos",
+  "example_pt": "Onde estão os seus documentos?",
+  "example_en": "Where are your documents?",
+  "note": "plural of seu"
+ },
+ {
+  "rank": 128,
+  "word": "dele",
+  "english": "his, of him",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "DEE-lee",
+  "example_pt": "Este é o carro dele.",
+  "example_en": "This is his car.",
+  "note": "contraction of de + ele"
+ },
+ {
+  "rank": 129,
+  "word": "ficar",
+  "english": "to stay, to become, to be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "fee-KAW",
+  "example_pt": "Eu vou ficar em casa hoje.",
+  "example_en": "I will stay home today.",
+  "note": ""
+ },
+ {
+  "rank": 130,
+  "word": "parece",
+  "english": "seems, looks like",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pa-REE-see",
+  "example_pt": "Isso parece uma boa ideia.",
+  "example_en": "That seems like a good idea.",
+  "note": "from verb parecer"
+ },
+ {
+  "rank": 131,
+  "word": "oh",
+  "english": "oh",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "OH",
+  "example_pt": "Oh, eu esqueci a chave.",
+  "example_en": "Oh, I forgot the key.",
+  "note": ""
+ },
+ {
+  "rank": 132,
+  "word": "claro",
+  "english": "clear, of course, bright",
+  "part_of_speech": "adjective, adverb",
+  "pronunciation_hint": "KLA-roo",
+  "example_pt": "Claro que eu vou com você.",
+  "example_en": "Of course I will go with you.",
+  "note": ""
+ },
+ {
+  "rank": 133,
+  "word": "depois",
+  "english": "after, later",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "de-POYS",
+  "example_pt": "Vamos conversar depois do jantar.",
+  "example_en": "Let us talk after dinner.",
+  "note": ""
+ },
+ {
+  "rank": 134,
+  "word": "tinha",
+  "english": "had",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TEE-nya",
+  "example_pt": "Eu tinha muito trabalho ontem.",
+  "example_en": "I had a lot of work yesterday.",
+  "note": "verb ter, imperfect past"
+ },
+ {
+  "rank": 135,
+  "word": "falar",
+  "english": "to speak, to talk",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "fa-LAR",
+  "example_pt": "Eu preciso falar com você.",
+  "example_en": "I need to talk to you.",
+  "note": ""
+ },
+ {
+  "rank": 136,
+  "word": "coisas",
+  "english": "things",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KOY-zuhs",
+  "example_pt": "Eu tenho muitas coisas para fazer.",
+  "example_en": "I have many things to do.",
+  "note": ""
+ },
+ {
+  "rank": 137,
+  "word": "antes",
+  "english": "before",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "AN-chees",
+  "example_pt": "Lave as mãos antes de comer.",
+  "example_en": "Wash your hands before eating.",
+  "note": ""
+ },
+ {
+  "rank": 138,
+  "word": "pessoas",
+  "english": "people",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "pe-SO-uhs",
+  "example_pt": "Muitas pessoas gostam de viajar.",
+  "example_en": "Many people like to travel.",
+  "note": ""
+ },
+ {
+  "rank": 139,
+  "word": "pouco",
+  "english": "little, few",
+  "part_of_speech": "adjective, adverb",
+  "pronunciation_hint": "PO-koo",
+  "example_pt": "Eu comi pouco hoje.",
+  "example_en": "I ate little today.",
+  "note": ""
+ },
+ {
+  "rank": 140,
+  "word": "pelo",
+  "english": "through the, by the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "PE-loo",
+  "example_pt": "Ele passou pelo parque.",
+  "example_en": "He passed through the park.",
+  "note": "contraction of por + o"
+ },
+ {
+  "rank": 141,
+  "word": "preciso",
+  "english": "need, necessary",
+  "part_of_speech": "verb, adjective",
+  "pronunciation_hint": "pre-SEE-zoo",
+  "example_pt": "Eu preciso de ajuda agora.",
+  "example_en": "I need help now.",
+  "note": "verb precisar (1st person singular) or adjective (necessary)"
+ },
+ {
+  "rank": 142,
+  "word": "apenas",
+  "english": "only, just",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "a-PE-nahs",
+  "example_pt": "Apenas uma pessoa veio.",
+  "example_en": "Only one person came.",
+  "note": ""
+ },
+ {
+  "rank": 143,
+  "word": "homem",
+  "english": "man",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "O-meing",
+  "example_pt": "Aquele homem é meu pai.",
+  "example_en": "That man is my father.",
+  "note": ""
+ },
+ {
+  "rank": 144,
+  "word": "deve",
+  "english": "must, should, owe",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DE-vee",
+  "example_pt": "Ele deve chegar agora.",
+  "example_en": "He should arrive now.",
+  "note": "verb dever, 3rd person singular"
+ },
+ {
+  "rank": 145,
+  "word": "nem",
+  "english": "neither, nor, not even",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "neing",
+  "example_pt": "Nem eu sei a resposta.",
+  "example_en": "Not even I know the answer.",
+  "note": ""
+ },
+ {
+  "rank": 146,
+  "word": "boa",
+  "english": "good",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "BO-ah",
+  "example_pt": "Tenha uma boa viagem.",
+  "example_en": "Have a good trip.",
+  "note": ""
+ },
+ {
+  "rank": 147,
+  "word": "dois",
+  "english": "two",
+  "part_of_speech": "numeral",
+  "pronunciation_hint": "do-ees",
+  "example_pt": "Eu quero dois cafés.",
+  "example_en": "I want two coffees.",
+  "note": ""
+ },
+ {
+  "rank": 148,
+  "word": "fazendo",
+  "english": "doing, making",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "fa-ZEN-doo",
+  "example_pt": "O que você está fazendo?",
+  "example_en": "What are you doing?",
+  "note": "gerund of fazer"
+ },
+ {
+  "rank": 149,
+  "word": "todo",
+  "english": "all, every, whole",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "TO-doo",
+  "example_pt": "Eu trabalho todo dia.",
+  "example_en": "I work every day.",
+  "note": ""
+ },
+ {
+  "rank": 150,
+  "word": "lugar",
+  "english": "place, spot, location",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "loo-GAW",
+  "example_pt": "Este é um bom lugar.",
+  "example_en": "This is a good place.",
+  "note": ""
+ },
+ {
+  "rank": 151,
+  "word": "faz",
+  "english": "does, makes",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FAHS",
+  "example_pt": "Ele faz tudo sozinho.",
+  "example_en": "He does everything alone.",
+  "note": "verb fazer, 3rd person singular present"
+ },
+ {
+  "rank": 152,
+  "word": "acha",
+  "english": "thinks, finds",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "A-sha",
+  "example_pt": "O que você acha disso?",
+  "example_en": "What do you think about this?",
+  "note": "verb achar, 3rd person singular present"
+ },
+ {
+  "rank": 153,
+  "word": "fez",
+  "english": "did, made",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FEHS",
+  "example_pt": "Ela fez um bolo.",
+  "example_en": "She made a cake.",
+  "note": "verb fazer, 3rd person singular past tense"
+ },
+ {
+  "rank": 154,
+  "word": "aí",
+  "english": "there, then",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "a-EE",
+  "example_pt": "Fica aí um pouco.",
+  "example_en": "Stay there for a bit.",
+  "note": ""
+ },
+ {
+  "rank": 155,
+  "word": "fora",
+  "english": "outside, out",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "FO-ha",
+  "example_pt": "O cachorro está fora.",
+  "example_en": "The dog is outside.",
+  "note": ""
+ },
+ {
+  "rank": 156,
+  "word": "estar",
+  "english": "to be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TAH",
+  "example_pt": "Eu preciso estar pronto.",
+  "example_en": "I need to be ready.",
+  "note": "infinitive form of to be"
+ },
+ {
+  "rank": 157,
+  "word": "qual",
+  "english": "which, what",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "KWAU",
+  "example_pt": "Qual é o seu nome?",
+  "example_en": "What is your name?",
+  "note": ""
+ },
+ {
+  "rank": 158,
+  "word": "disso",
+  "english": "about that, of that",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "DJEE-soo",
+  "example_pt": "Eu não gosto disso.",
+  "example_en": "I do not like that.",
+  "note": "contraction of de + isso"
+ },
+ {
+  "rank": 159,
+  "word": "trabalho",
+  "english": "work, job",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "tra-BAW-lyoo",
+  "example_pt": "Eu tenho muito trabalho hoje.",
+  "example_en": "I have a lot of work today.",
+  "note": ""
+ },
+ {
+  "rank": 160,
+  "word": "precisa",
+  "english": "needs, requires",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pre-SEE-zah",
+  "example_pt": "Ela precisa de ajuda.",
+  "example_en": "She needs help.",
+  "note": "3rd person singular of precisar"
+ },
+ {
+  "rank": 161,
+  "word": "das",
+  "english": "of the, from the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "dahs",
+  "example_pt": "Eu gosto das flores.",
+  "example_en": "I like the flowers.",
+  "note": "contraction of de + as"
+ },
+ {
+  "rank": 162,
+  "word": "hoje",
+  "english": "today",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "OH-jee",
+  "example_pt": "Vou sair hoje.",
+  "example_en": "I am going out today.",
+  "note": ""
+ },
+ {
+  "rank": 163,
+  "word": "ninguém",
+  "english": "nobody, no one",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "neen-GAY-ee",
+  "example_pt": "Ninguém sabe a resposta.",
+  "example_en": "Nobody knows the answer.",
+  "note": ""
+ },
+ {
+  "rank": 164,
+  "word": "novo",
+  "english": "new, young",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "NOH-voo",
+  "example_pt": "Comprei um carro novo.",
+  "example_en": "I bought a new car.",
+  "note": ""
+ },
+ {
+  "rank": 165,
+  "word": "queria",
+  "english": "wanted, would like",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "kee-REE-ah",
+  "example_pt": "Eu queria um café.",
+  "example_en": "I would like a coffee.",
+  "note": "imperfect tense of querer"
+ },
+ {
+  "rank": 166,
+  "word": "ei",
+  "english": "hey",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "AY",
+  "example_pt": "Ei, você pode me ajudar?",
+  "example_en": "Hey, can you help me?",
+  "note": ""
+ },
+ {
+  "rank": 167,
+  "word": "comigo",
+  "english": "with me",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "ko-MEE-goo",
+  "example_pt": "Venha comigo agora.",
+  "example_en": "Come with me now.",
+  "note": ""
+ },
+ {
+  "rank": 168,
+  "word": "mundo",
+  "english": "world",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MOON-doo",
+  "example_pt": "O mundo é muito grande.",
+  "example_en": "The world is very big.",
+  "note": ""
+ },
+ {
+  "rank": 169,
+  "word": "saber",
+  "english": "to know",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "sa-BEH",
+  "example_pt": "Eu preciso saber a verdade.",
+  "example_en": "I need to know the truth.",
+  "note": ""
+ },
+ {
+  "rank": 170,
+  "word": "alguma",
+  "english": "some, any",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "aw-GOO-ma",
+  "example_pt": "Você tem alguma dúvida?",
+  "example_en": "Do you have any questions?",
+  "note": ""
+ },
+ {
+  "rank": 171,
+  "word": "dar",
+  "english": "to give",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "dah",
+  "example_pt": "Pode me dar um copo?",
+  "example_en": "Can you give me a glass?",
+  "note": ""
+ },
+ {
+  "rank": 172,
+  "word": "podemos",
+  "english": "we can",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "po-DEH-moos",
+  "example_pt": "Nós podemos ir hoje.",
+  "example_en": "We can go today.",
+  "note": "verb poder, 1st person plural: we can"
+ },
+ {
+  "rank": 173,
+  "word": "grande",
+  "english": "big, large, great",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "GRAWN-dee",
+  "example_pt": "Esta casa é muito grande.",
+  "example_en": "This house is very big.",
+  "note": ""
+ },
+ {
+  "rank": 174,
+  "word": "sinto",
+  "english": "I feel",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SEEN-too",
+  "example_pt": "Eu sinto muito por isso.",
+  "example_en": "I am very sorry for that.",
+  "note": "verb sentir, 1st person singular: I feel"
+ },
+ {
+  "rank": 175,
+  "word": "seja",
+  "english": "be, let it be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SEH-jah",
+  "example_pt": "Que seja o que Deus quiser.",
+  "example_en": "Let it be what God wants.",
+  "note": "subjunctive form of ser"
+ },
+ {
+  "rank": 176,
+  "word": "nossa",
+  "english": "our",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "NAW-sah",
+  "example_pt": "Essa é nossa casa.",
+  "example_en": "This is our house.",
+  "note": "feminine form of nosso"
+ },
+ {
+  "rank": 177,
+  "word": "poderia",
+  "english": "could",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "po-deh-REE-ah",
+  "example_pt": "Você poderia me ajudar?",
+  "example_en": "Could you help me?",
+  "note": "conditional of poder"
+ },
+ {
+  "rank": 178,
+  "word": "dinheiro",
+  "english": "money",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "jee-NYEH-roo",
+  "example_pt": "Eu não tenho dinheiro.",
+  "example_en": "I do not have money.",
+  "note": ""
+ },
+ {
+  "rank": 179,
+  "word": "suas",
+  "english": "your, hers, theirs",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "SOO-ahs",
+  "example_pt": "Onde estão suas chaves?",
+  "example_en": "Where are your keys?",
+  "note": "plural feminine possessive"
+ },
+ {
+  "rank": 180,
+  "word": "será",
+  "english": "will be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "seh-RAH",
+  "example_pt": "Amanhã será um dia bom.",
+  "example_en": "Tomorrow will be a good day.",
+  "note": "future of ser"
+ },
+ {
+  "rank": 181,
+  "word": "nome",
+  "english": "name",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "NAW-mee",
+  "example_pt": "Qual é o seu nome?",
+  "example_en": "What is your name?",
+  "note": ""
+ },
+ {
+  "rank": 182,
+  "word": "quanto",
+  "english": "how much, how many",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "KWAWN-too",
+  "example_pt": "Quanto custa isso?",
+  "example_en": "How much does this cost?",
+  "note": ""
+ },
+ {
+  "rank": 183,
+  "word": "qualquer",
+  "english": "any, whichever",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "kwaw-KEHR",
+  "example_pt": "Pode ser qualquer dia.",
+  "example_en": "It can be any day.",
+  "note": ""
+ },
+ {
+  "rank": 184,
+  "word": "pela",
+  "english": "by the, through the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "PEH-la",
+  "example_pt": "Ela passou pela porta.",
+  "example_en": "She went through the door.",
+  "note": "contraction of por + a"
+ },
+ {
+  "rank": 185,
+  "word": "outro",
+  "english": "other, another",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "OW-troo",
+  "example_pt": "Preciso de outro copo.",
+  "example_en": "I need another glass.",
+  "note": ""
+ },
+ {
+  "rank": 186,
+  "word": "vá",
+  "english": "go",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VAH",
+  "example_pt": "Vá embora agora.",
+  "example_en": "Go away now.",
+  "note": "imperative of ir"
+ },
+ {
+  "rank": 187,
+  "word": "lhe",
+  "english": "him, her, to you",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "LYEE",
+  "example_pt": "Eu lhe dei o livro.",
+  "example_en": "I gave him the book.",
+  "note": "indirect object pronoun"
+ },
+ {
+  "rank": 188,
+  "word": "dela",
+  "english": "of her, hers",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "DEH-la",
+  "example_pt": "Esta é a casa dela.",
+  "example_en": "This is her house.",
+  "note": "contraction of de + ela"
+ },
+ {
+  "rank": 189,
+  "word": "nosso",
+  "english": "our, ours",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "NOH-soo",
+  "example_pt": "Este é o nosso carro.",
+  "example_en": "This is our car.",
+  "note": ""
+ },
+ {
+  "rank": 190,
+  "word": "oi",
+  "english": "hi, hello",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "OY",
+  "example_pt": "Oi, tudo bem?",
+  "example_en": "Hi, how are you?",
+  "note": ""
+ },
+ {
+  "rank": 191,
+  "word": "meus",
+  "english": "my, mine",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "MEH-oos",
+  "example_pt": "Esses são meus livros.",
+  "example_en": "These are my books.",
+  "note": "plural possessive pronoun"
+ },
+ {
+  "rank": 192,
+  "word": "desculpe",
+  "english": "sorry, excuse me",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "des-KOOL-pee",
+  "example_pt": "Desculpe pelo atraso.",
+  "example_en": "Sorry for the delay.",
+  "note": "imperative form of desculpar"
+ },
+ {
+  "rank": 193,
+  "word": "filho",
+  "english": "son, child",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "FEE-lyoo",
+  "example_pt": "Ele é meu filho.",
+  "example_en": "He is my son.",
+  "note": "masculine"
+ },
+ {
+  "rank": 194,
+  "word": "certeza",
+  "english": "certainty, sure",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ser-CHEH-zah",
+  "example_pt": "Tenho certeza disso.",
+  "example_en": "I am sure of that.",
+  "note": "often used in com certeza"
+ },
+ {
+  "rank": 195,
+  "word": "vão",
+  "english": "go, are going",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VOWNG",
+  "example_pt": "Eles vão sair hoje.",
+  "example_en": "They are going to go out today.",
+  "note": "verb ir, 3rd person plural"
+ },
+ {
+  "rank": 196,
+  "word": "outra",
+  "english": "other, another",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "OH-trah",
+  "example_pt": "Quero outra chance.",
+  "example_en": "I want another chance.",
+  "note": "feminine"
+ },
+ {
+  "rank": 197,
+  "word": "sair",
+  "english": "to go out, to leave",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "sa-EER",
+  "example_pt": "Eu vou sair hoje à noite.",
+  "example_en": "I am going out tonight.",
+  "note": ""
+ },
+ {
+  "rank": 198,
+  "word": "toda",
+  "english": "every, all, whole",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "TO-dah",
+  "example_pt": "Ela trabalha toda semana.",
+  "example_en": "She works every week.",
+  "note": ""
+ },
+ {
+  "rank": 199,
+  "word": "volta",
+  "english": "turn, return, trip",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "VOW-tah",
+  "example_pt": "A volta é muito longa.",
+  "example_en": "The return trip is very long.",
+  "note": ""
+ },
+ {
+  "rank": 200,
+  "word": "problema",
+  "english": "problem, issue",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "pro-BLEH-mah",
+  "example_pt": "Não tem problema nenhum.",
+  "example_en": "There is no problem at all.",
+  "note": ""
+ },
+ {
+  "rank": 201,
+  "word": "obrigada",
+  "english": "thank you",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "o-bri-GAH-dah",
+  "example_pt": "Muito obrigada pela ajuda.",
+  "example_en": "Thank you very much for the help.",
+  "note": "used by female speakers"
+ },
+ {
+  "rank": 202,
+  "word": "olá",
+  "english": "hello, hi",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "o-LAH",
+  "example_pt": "Olá, como você está?",
+  "example_en": "Hello, how are you?",
+  "note": ""
+ },
+ {
+  "rank": 203,
+  "word": "tipo",
+  "english": "type, kind, like",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "TEE-poo",
+  "example_pt": "Qual é o tipo de comida?",
+  "example_en": "What is the type of food?",
+  "note": ""
+ },
+ {
+  "rank": 204,
+  "word": "realmente",
+  "english": "really, actually",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "hee-a-MEN-chee",
+  "example_pt": "Eu realmente preciso ir agora.",
+  "example_en": "I really need to go now.",
+  "note": ""
+ },
+ {
+  "rank": 205,
+  "word": "sabia",
+  "english": "knew, wise",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "sa-BEE-ah",
+  "example_pt": "Eu sabia que você viria.",
+  "example_en": "I knew you would come.",
+  "note": "imperfect tense of saber"
+ },
+ {
+  "rank": 206,
+  "word": "aconteceu",
+  "english": "happened, occurred",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "a-kon-te-SE-oo",
+  "example_pt": "O que aconteceu ontem?",
+  "example_en": "What happened yesterday?",
+  "note": ""
+ },
+ {
+  "rank": 207,
+  "word": "menos",
+  "english": "less, fewer",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ME-nus",
+  "example_pt": "Eu quero menos açúcar.",
+  "example_en": "I want less sugar.",
+  "note": ""
+ },
+ {
+  "rank": 208,
+  "word": "mulher",
+  "english": "woman, wife",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "moo-YEH",
+  "example_pt": "Ela é uma mulher inteligente.",
+  "example_en": "She is an intelligent woman.",
+  "note": ""
+ },
+ {
+  "rank": 209,
+  "word": "algum",
+  "english": "some, any",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "aw-GOOM",
+  "example_pt": "Você tem algum plano?",
+  "example_en": "Do you have any plan?",
+  "note": ""
+ },
+ {
+  "rank": 210,
+  "word": "diga",
+  "english": "say, tell",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEE-gah",
+  "example_pt": "Diga a verdade para ele.",
+  "example_en": "Tell him the truth.",
+  "note": "imperative of dizer"
+ },
+ {
+  "rank": 211,
+  "word": "falando",
+  "english": "speaking, talking",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "fa-LAWN-doo",
+  "example_pt": "Estamos falando sobre trabalho.",
+  "example_en": "We are talking about work.",
+  "note": "gerund of falar"
+ },
+ {
+  "rank": 212,
+  "word": "espere",
+  "english": "wait",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-PEH-re",
+  "example_pt": "Espere um minuto, por favor.",
+  "example_en": "Wait a minute, please.",
+  "note": "imperative of esperar"
+ },
+ {
+  "rank": 213,
+  "word": "ótimo",
+  "english": "great, excellent",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "OH-chee-moo",
+  "example_pt": "Esse filme é ótimo.",
+  "example_en": "This movie is great.",
+  "note": ""
+ },
+ {
+  "rank": 214,
+  "word": "carro",
+  "english": "car",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KAH-hoo",
+  "example_pt": "Meu carro é azul.",
+  "example_en": "My car is blue.",
+  "note": ""
+ },
+ {
+  "rank": 215,
+  "word": "vezes",
+  "english": "times",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "VEH-zeez",
+  "example_pt": "Às vezes eu estudo.",
+  "example_en": "Sometimes I study.",
+  "note": ""
+ },
+ {
+  "rank": 216,
+  "word": "amigo",
+  "english": "friend",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ah-MEE-goo",
+  "example_pt": "Ele é meu melhor amigo.",
+  "example_en": "He is my best friend.",
+  "note": ""
+ },
+ {
+  "rank": 217,
+  "word": "primeiro",
+  "english": "first",
+  "part_of_speech": "numeral",
+  "pronunciation_hint": "pree-MAY-roo",
+  "example_pt": "Ele foi o primeiro da fila.",
+  "example_en": "He was the first in line.",
+  "note": ""
+ },
+ {
+  "rank": 218,
+  "word": "deveria",
+  "english": "should",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "de-ve-REE-ah",
+  "example_pt": "Você deveria dormir cedo.",
+  "example_en": "You should sleep early.",
+  "note": "verb dever, conditional"
+ },
+ {
+  "rank": 219,
+  "word": "seria",
+  "english": "would be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "se-REE-ah",
+  "example_pt": "Isso seria muito legal.",
+  "example_en": "That would be very cool.",
+  "note": "verb ser, conditional"
+ },
+ {
+  "rank": 220,
+  "word": "venha",
+  "english": "come",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VAY-nyah",
+  "example_pt": "Venha aqui agora.",
+  "example_en": "Come here now.",
+  "note": "verb vir, imperative or subjunctive"
+ },
+ {
+  "rank": 221,
+  "word": "três",
+  "english": "three",
+  "part_of_speech": "numeral",
+  "pronunciation_hint": "TREHS",
+  "example_pt": "Eu tenho três irmãos.",
+  "example_en": "I have three siblings.",
+  "note": ""
+ },
+ {
+  "rank": 222,
+  "word": "entre",
+  "english": "between, among",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "EN-treh",
+  "example_pt": "O gato está entre as caixas.",
+  "example_en": "The cat is between the boxes.",
+  "note": ""
+ },
+ {
+  "rank": 223,
+  "word": "daqui",
+  "english": "from here, from now",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "da-KEE",
+  "example_pt": "Saia daqui agora.",
+  "example_en": "Get out of here now.",
+  "note": "contraction of de + aqui"
+ },
+ {
+  "rank": 224,
+  "word": "sério",
+  "english": "serious, really",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "SEH-ree-oo",
+  "example_pt": "Você está falando sério?",
+  "example_en": "Are you serious?",
+  "note": ""
+ },
+ {
+  "rank": 225,
+  "word": "diz",
+  "english": "says, tells",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEEZ",
+  "example_pt": "Ele diz que vai chegar cedo.",
+  "example_en": "He says he will arrive early.",
+  "note": "verb dizer, 3rd person singular"
+ },
+ {
+  "rank": 226,
+  "word": "voltar",
+  "english": "to return, to come back",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "vol-TAH",
+  "example_pt": "Eu preciso voltar para casa.",
+  "example_en": "I need to return home.",
+  "note": ""
+ },
+ {
+  "rank": 227,
+  "word": "ah",
+  "english": "ah, oh",
+  "part_of_speech": "interjection",
+  "pronunciation_hint": "AH",
+  "example_pt": "Ah, entendi o que você disse.",
+  "example_en": "Ah, I understood what you said.",
+  "note": ""
+ },
+ {
+  "rank": 228,
+  "word": "parte",
+  "english": "part, portion",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "PAR-chee",
+  "example_pt": "Esta é a melhor parte do filme.",
+  "example_en": "This is the best part of the movie.",
+  "note": ""
+ },
+ {
+  "rank": 229,
+  "word": "amor",
+  "english": "love",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "a-MOR",
+  "example_pt": "O amor é lindo.",
+  "example_en": "Love is beautiful.",
+  "note": ""
+ },
+ {
+  "rank": 230,
+  "word": "feliz",
+  "english": "happy",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "fe-LEEZ",
+  "example_pt": "Estou muito feliz hoje.",
+  "example_en": "I am very happy today.",
+  "note": ""
+ },
+ {
+  "rank": 231,
+  "word": "às",
+  "english": "to the, at the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "AHZ",
+  "example_pt": "Cheguei às oito horas.",
+  "example_en": "I arrived at eight o'clock.",
+  "note": "contraction of a + as"
+ },
+ {
+  "rank": 232,
+  "word": "viu",
+  "english": "saw, did you see",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEE-oo",
+  "example_pt": "Você viu aquilo?",
+  "example_en": "Did you see that?",
+  "note": "verb ver, 3rd person past or informal question"
+ },
+ {
+  "rank": 233,
+  "word": "embora",
+  "english": "although, even though",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "em-BOH-ra",
+  "example_pt": "Saí embora estivesse chovendo.",
+  "example_en": "I left although it was raining.",
+  "note": ""
+ },
+ {
+  "rank": 234,
+  "word": "família",
+  "english": "family",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "fa-MEE-lya",
+  "example_pt": "Minha família é grande.",
+  "example_en": "My family is big.",
+  "note": ""
+ },
+ {
+  "rank": 235,
+  "word": "olhe",
+  "english": "look",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "OH-lee",
+  "example_pt": "Olhe para mim.",
+  "example_en": "Look at me.",
+  "note": "imperative form of olhar"
+ },
+ {
+  "rank": 236,
+  "word": "atrás",
+  "english": "behind, back",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ah-TRAHZ",
+  "example_pt": "O gato está atrás da porta.",
+  "example_en": "The cat is behind the door.",
+  "note": ""
+ },
+ {
+  "rank": 237,
+  "word": "tenha",
+  "english": "have",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TEN-yah",
+  "example_pt": "Espero que você tenha um bom dia.",
+  "example_en": "I hope you have a good day.",
+  "note": "verb ter, subjunctive 1st/3rd person"
+ },
+ {
+  "rank": 238,
+  "word": "faça",
+  "english": "do, make",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FAH-sah",
+  "example_pt": "Faça o que eu digo.",
+  "example_en": "Do what I say.",
+  "note": "verb fazer, imperative or subjunctive 1st/3rd person"
+ },
+ {
+  "rank": 239,
+  "word": "pensei",
+  "english": "thought",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pen-SAY",
+  "example_pt": "Eu pensei em você hoje.",
+  "example_en": "I thought about you today.",
+  "note": "verb pensar, past tense 1st person"
+ },
+ {
+  "rank": 240,
+  "word": "ajudar",
+  "english": "help",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ah-joo-DAH",
+  "example_pt": "Você pode me ajudar?",
+  "example_en": "Can you help me?",
+  "note": ""
+ },
+ {
+  "rank": 241,
+  "word": "todas",
+  "english": "all, every",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "TOH-dahs",
+  "example_pt": "Todas as pessoas foram embora.",
+  "example_en": "All the people left.",
+  "note": ""
+ },
+ {
+  "rank": 242,
+  "word": "olha",
+  "english": "look, watch",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "OH-lah",
+  "example_pt": "Olha quem chegou!",
+  "example_en": "Look who arrived!",
+  "note": "verb olhar, imperative or present 3rd person"
+ },
+ {
+  "rank": 243,
+  "word": "aquele",
+  "english": "that",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "ah-KEH-lee",
+  "example_pt": "Aquele carro é meu.",
+  "example_en": "That car is mine.",
+  "note": ""
+ },
+ {
+  "rank": 244,
+  "word": "duas",
+  "english": "two",
+  "part_of_speech": "numeral",
+  "pronunciation_hint": "DOO-ahs",
+  "example_pt": "Tenho duas irmãs.",
+  "example_en": "I have two sisters.",
+  "note": ""
+ },
+ {
+  "rank": 245,
+  "word": "querida",
+  "english": "dear, beloved",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "keh-REE-dah",
+  "example_pt": "Você é muito querida.",
+  "example_en": "You are very dear.",
+  "note": ""
+ },
+ {
+  "rank": 246,
+  "word": "frente",
+  "english": "front",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "FREN-chee",
+  "example_pt": "Ele mora na frente.",
+  "example_en": "He lives in the front.",
+  "note": ""
+ },
+ {
+  "rank": 247,
+  "word": "vi",
+  "english": "saw",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEE",
+  "example_pt": "Eu vi aquele filme.",
+  "example_en": "I saw that movie.",
+  "note": "verb ver, 1st person past: I saw"
+ },
+ {
+  "rank": 248,
+  "word": "indo",
+  "english": "going",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "EEN-doo",
+  "example_pt": "Estou indo agora.",
+  "example_en": "I am going now.",
+  "note": "gerund of ir"
+ },
+ {
+  "rank": 249,
+  "word": "alguns",
+  "english": "some, a few",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "aw-GOONZ",
+  "example_pt": "Tenho alguns amigos aqui.",
+  "example_en": "I have some friends here.",
+  "note": ""
+ },
+ {
+  "rank": 250,
+  "word": "dias",
+  "english": "days",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "JEE-ahs",
+  "example_pt": "Faltam dois dias.",
+  "example_en": "Two days left.",
+  "note": ""
+ },
+ {
+  "rank": 251,
+  "word": "fui",
+  "english": "went, was",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FOO-ee",
+  "example_pt": "Eu fui ao mercado.",
+  "example_en": "I went to the market.",
+  "note": "verb ser or ir, 1st person past"
+ },
+ {
+  "rank": 252,
+  "word": "vem",
+  "english": "comes",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEM",
+  "example_pt": "Ele vem comigo hoje.",
+  "example_en": "He comes with me today.",
+  "note": "verb vir, 3rd person singular present"
+ },
+ {
+  "rank": 253,
+  "word": "lado",
+  "english": "side",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "LA-doo",
+  "example_pt": "Fique do meu lado.",
+  "example_en": "Stay by my side.",
+  "note": ""
+ },
+ {
+  "rank": 254,
+  "word": "podem",
+  "english": "can, are able to",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "PO-deem",
+  "example_pt": "Eles podem ir agora.",
+  "example_en": "They can go now.",
+  "note": "verb poder, 3rd person plural present"
+ },
+ {
+  "rank": 255,
+  "word": "fiz",
+  "english": "did, made",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FIZ",
+  "example_pt": "Eu fiz o jantar.",
+  "example_en": "I made dinner.",
+  "note": "verb fazer, 1st person singular past"
+ },
+ {
+  "rank": 256,
+  "word": "nas",
+  "english": "in the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "NAZ",
+  "example_pt": "As chaves estão nas caixas.",
+  "example_en": "The keys are in the boxes.",
+  "note": "contraction of em + as"
+ },
+ {
+  "rank": 257,
+  "word": "pare",
+  "english": "stop",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "PA-ree",
+  "example_pt": "Pare de falar agora.",
+  "example_en": "Stop talking now.",
+  "note": "imperative form of parar"
+ },
+ {
+  "rank": 258,
+  "word": "tarde",
+  "english": "afternoon, late",
+  "part_of_speech": "noun, adverb",
+  "pronunciation_hint": "TAR-dee",
+  "example_pt": "A tarde está bonita.",
+  "example_en": "The afternoon is beautiful.",
+  "note": ""
+ },
+ {
+  "rank": 259,
+  "word": "gosto",
+  "english": "taste, like",
+  "part_of_speech": "noun/verb",
+  "pronunciation_hint": "GOS-too",
+  "example_pt": "Eu gosto de café.",
+  "example_en": "I like coffee.",
+  "note": "noun taste or verb like (first person singular)"
+ },
+ {
+  "rank": 260,
+  "word": "precisamos",
+  "english": "we need",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "preh-see-ZAH-moos",
+  "example_pt": "Precisamos ir agora.",
+  "example_en": "We need to go now.",
+  "note": "verb precisar, first person plural"
+ },
+ {
+  "rank": 261,
+  "word": "caso",
+  "english": "case, if",
+  "part_of_speech": "noun/conjunction",
+  "pronunciation_hint": "KAH-zoo",
+  "example_pt": "Em caso de dúvida, pergunte.",
+  "example_en": "In case of doubt, ask.",
+  "note": "also used as a conjunction meaning in case"
+ },
+ {
+  "rank": 262,
+  "word": "fique",
+  "english": "stay, be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FEE-kee",
+  "example_pt": "Fique à vontade.",
+  "example_en": "Feel free.",
+  "note": "subjunctive or imperative form of ficar"
+ },
+ {
+  "rank": 263,
+  "word": "dentro",
+  "english": "inside, within",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "DEN-troo",
+  "example_pt": "Está dentro da caixa.",
+  "example_en": "It is inside the box.",
+  "note": ""
+ },
+ {
+  "rank": 264,
+  "word": "cidade",
+  "english": "city, town",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "see-DAH-jee",
+  "example_pt": "Eu moro nesta cidade.",
+  "example_en": "I live in this city.",
+  "note": ""
+ },
+ {
+  "rank": 265,
+  "word": "momento",
+  "english": "moment",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "moh-MEN-too",
+  "example_pt": "Só um momento, por favor.",
+  "example_en": "Just a moment, please.",
+  "note": ""
+ },
+ {
+  "rank": 266,
+  "word": "pegar",
+  "english": "take, grab, catch",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "peh-GAH",
+  "example_pt": "Preciso pegar o ônibus.",
+  "example_en": "I need to catch the bus.",
+  "note": ""
+ },
+ {
+  "rank": 267,
+  "word": "foram",
+  "english": "were, went",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FO-rung",
+  "example_pt": "Eles foram embora cedo.",
+  "example_en": "They left early.",
+  "note": "past tense of ser or ir"
+ },
+ {
+  "rank": 268,
+  "word": "nenhum",
+  "english": "no, none, not any",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "ne-NYOOM",
+  "example_pt": "Não tenho nenhum problema com isso.",
+  "example_en": "I have no problem with that.",
+  "note": "negative pronoun"
+ },
+ {
+  "rank": 269,
+  "word": "gente",
+  "english": "people, us, folks",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "JEN-chee",
+  "example_pt": "A gente vai sair hoje.",
+  "example_en": "We are going out today.",
+  "note": "often used as informal we"
+ },
+ {
+  "rank": 270,
+  "word": "somos",
+  "english": "are",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SO-moos",
+  "example_pt": "Nós somos muito felizes.",
+  "example_en": "We are very happy.",
+  "note": "verb ser, 1st person plural"
+ },
+ {
+  "rank": 271,
+  "word": "amanhã",
+  "english": "tomorrow",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "a-ma-NYA",
+  "example_pt": "Amanhã eu vou trabalhar.",
+  "example_en": "Tomorrow I will work.",
+  "note": ""
+ },
+ {
+  "rank": 272,
+  "word": "fosse",
+  "english": "were, might be",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FO-see",
+  "example_pt": "Se eu fosse você eu iria.",
+  "example_en": "If I were you I would go.",
+  "note": "imperfect subjunctive of ser or ir"
+ },
+ {
+  "rank": 273,
+  "word": "cabeça",
+  "english": "head",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ka-BE-sa",
+  "example_pt": "Minha cabeça está doendo.",
+  "example_en": "My head is hurting.",
+  "note": ""
+ },
+ {
+  "rank": 274,
+  "word": "gostaria",
+  "english": "would like",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "gos-ta-REE-a",
+  "example_pt": "Eu gostaria de um café.",
+  "example_en": "I would like a coffee.",
+  "note": "conditional tense of gostar"
+ },
+ {
+  "rank": 275,
+  "word": "amigos",
+  "english": "friends",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "a-MEE-goos",
+  "example_pt": "Meus amigos estão chegando.",
+  "example_en": "My friends are arriving.",
+  "note": ""
+ },
+ {
+  "rank": 276,
+  "word": "mal",
+  "english": "bad, badly, evil",
+  "part_of_speech": "adverb, adjective, noun",
+  "pronunciation_hint": "MAW",
+  "example_pt": "Ele se sente mal hoje.",
+  "example_en": "He feels bad today.",
+  "note": ""
+ },
+ {
+  "rank": 277,
+  "word": "enquanto",
+  "english": "while",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "en-KWAN-too",
+  "example_pt": "Enquanto você estuda, eu cozinho.",
+  "example_en": "While you study, I cook.",
+  "note": ""
+ },
+ {
+  "rank": 278,
+  "word": "homens",
+  "english": "men",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "O-meens",
+  "example_pt": "Aqueles homens são gentis.",
+  "example_en": "Those men are kind.",
+  "note": ""
+ },
+ {
+  "rank": 279,
+  "word": "logo",
+  "english": "soon, then, therefore",
+  "part_of_speech": "adverb, conjunction",
+  "pronunciation_hint": "LO-goo",
+  "example_pt": "Eu volto logo.",
+  "example_en": "I will be back soon.",
+  "note": ""
+ },
+ {
+  "rank": 280,
+  "word": "deles",
+  "english": "their, theirs",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "DE-lees",
+  "example_pt": "Esta é a casa deles.",
+  "example_en": "This is their house.",
+  "note": "contraction of de + eles"
+ },
+ {
+  "rank": 281,
+  "word": "desde",
+  "english": "since, from",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "DEZ-jee",
+  "example_pt": "Moro aqui desde janeiro.",
+  "example_en": "I have lived here since January.",
+  "note": ""
+ },
+ {
+  "rank": 282,
+  "word": "tanto",
+  "english": "so much, so many",
+  "part_of_speech": "adverb, adjective, pronoun",
+  "pronunciation_hint": "TANG-too",
+  "example_pt": "Ele comeu tanto hoje.",
+  "example_en": "He ate so much today.",
+  "note": ""
+ },
+ {
+  "rank": 283,
+  "word": "garota",
+  "english": "girl",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ga-RO-ta",
+  "example_pt": "Aquela garota é muito simpática.",
+  "example_en": "That girl is very nice.",
+  "note": ""
+ },
+ {
+  "rank": 284,
+  "word": "pessoa",
+  "english": "person",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "pe-SO-a",
+  "example_pt": "Ela é uma pessoa incrível.",
+  "example_en": "She is an incredible person.",
+  "note": ""
+ },
+ {
+  "rank": 285,
+  "word": "legal",
+  "english": "cool, nice",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "le-GAW",
+  "example_pt": "Que ideia legal!",
+  "example_en": "What a cool idea!",
+  "note": ""
+ },
+ {
+  "rank": 286,
+  "word": "amo",
+  "english": "love",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "A-moh",
+  "example_pt": "Eu amo viajar com você.",
+  "example_en": "I love traveling with you.",
+  "note": "verb amar, 1st person: I love"
+ },
+ {
+  "rank": 287,
+  "word": "rápido",
+  "english": "fast, quick",
+  "part_of_speech": "adjective, adverb",
+  "pronunciation_hint": "RA-pee-doo",
+  "example_pt": "Por favor, fale mais rápido.",
+  "example_en": "Please, speak faster.",
+  "note": ""
+ },
+ {
+  "rank": 288,
+  "word": "algumas",
+  "english": "some, a few",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "aw-GOO-mahs",
+  "example_pt": "Tenho algumas dúvidas sobre isso.",
+  "example_en": "I have some questions about this.",
+  "note": ""
+ },
+ {
+  "rank": 289,
+  "word": "cada",
+  "english": "each, every",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "KA-da",
+  "example_pt": "Cada dia é uma nova oportunidade.",
+  "example_en": "Each day is a new opportunity.",
+  "note": ""
+ },
+ {
+  "rank": 290,
+  "word": "jeito",
+  "english": "way, manner, style",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "JAY-too",
+  "example_pt": "Esse é o meu jeito de viver.",
+  "example_en": "This is my way of living.",
+  "note": ""
+ },
+ {
+  "rank": 291,
+  "word": "tentando",
+  "english": "trying",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ten-TAHN-doo",
+  "example_pt": "Estou tentando falar português.",
+  "example_en": "I am trying to speak Portuguese.",
+  "note": "gerund of tentar"
+ },
+ {
+  "rank": 292,
+  "word": "meio",
+  "english": "half, middle, a bit",
+  "part_of_speech": "adverb/adjective",
+  "pronunciation_hint": "MAY-oo",
+  "example_pt": "Estou meio cansado hoje.",
+  "example_en": "I am a bit tired today.",
+  "note": "also used as a bit"
+ },
+ {
+  "rank": 293,
+  "word": "outros",
+  "english": "others, other",
+  "part_of_speech": "pronoun/adjective",
+  "pronunciation_hint": "OW-troos",
+  "example_pt": "Preciso de outros livros.",
+  "example_en": "I need other books.",
+  "note": ""
+ },
+ {
+  "rank": 294,
+  "word": "têm",
+  "english": "have",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TAYNG",
+  "example_pt": "Eles têm muito dinheiro.",
+  "example_en": "They have a lot of money.",
+  "note": "verb ter, 3rd person plural"
+ },
+ {
+  "rank": 295,
+  "word": "medo",
+  "english": "fear",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MAY-doo",
+  "example_pt": "Eu tenho medo do escuro.",
+  "example_en": "I am afraid of the dark.",
+  "note": ""
+ },
+ {
+  "rank": 296,
+  "word": "minhas",
+  "english": "my, mine",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "MEE-nyahs",
+  "example_pt": "Onde estão minhas chaves?",
+  "example_en": "Where are my keys?",
+  "note": ""
+ },
+ {
+  "rank": 297,
+  "word": "importa",
+  "english": "matters",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "im-POR-tah",
+  "example_pt": "Isso não importa agora.",
+  "example_en": "That does not matter now.",
+  "note": ""
+ },
+ {
+  "rank": 298,
+  "word": "irmão",
+  "english": "brother",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "eer-MAWNG",
+  "example_pt": "Meu irmão mora em São Paulo.",
+  "example_en": "My brother lives in Sao Paulo.",
+  "note": ""
+ },
+ {
+  "rank": 299,
+  "word": "errado",
+  "english": "wrong, incorrect",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "eh-HAH-doo",
+  "example_pt": "Você está errado sobre isso.",
+  "example_en": "You are wrong about that.",
+  "note": ""
+ },
+ {
+  "rank": 300,
+  "word": "história",
+  "english": "history, story",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "his-TOH-ree-ah",
+  "example_pt": "Me conta uma história.",
+  "example_en": "Tell me a story.",
+  "note": ""
+ },
+ {
+  "rank": 301,
+  "word": "primeira",
+  "english": "first",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "pri-MAY-rah",
+  "example_pt": "Esta é a primeira vez.",
+  "example_en": "This is the first time.",
+  "note": ""
+ },
+ {
+  "rank": 302,
+  "word": "quase",
+  "english": "almost, nearly",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "KWAH-zee",
+  "example_pt": "Já são quase dez horas.",
+  "example_en": "It is almost ten o'clock.",
+  "note": ""
+ },
+ {
+  "rank": 303,
+  "word": "horas",
+  "english": "hours",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "OH-rahs",
+  "example_pt": "Esperei por duas horas.",
+  "example_en": "I waited for two hours.",
+  "note": ""
+ },
+ {
+  "rank": 304,
+  "word": "encontrar",
+  "english": "to find, to meet",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "en-kon-TAH",
+  "example_pt": "Preciso encontrar minhas chaves.",
+  "example_en": "I need to find my keys.",
+  "note": ""
+ },
+ {
+  "rank": 305,
+  "word": "nova",
+  "english": "new",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "NOH-vah",
+  "example_pt": "Comprei uma casa nova.",
+  "example_en": "I bought a new house.",
+  "note": ""
+ },
+ {
+  "rank": 306,
+  "word": "essas",
+  "english": "these, those",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-sahs",
+  "example_pt": "O que são essas coisas?",
+  "example_en": "What are these things?",
+  "note": "demonstrative pronoun, feminine plural"
+ },
+ {
+  "rank": 307,
+  "word": "pessoal",
+  "english": "people, guys",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "pess-ow-AW",
+  "example_pt": "O pessoal vai viajar hoje.",
+  "example_en": "The guys are going to travel today.",
+  "note": ""
+ },
+ {
+  "rank": 308,
+  "word": "dá",
+  "english": "gives, allows, works",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DAH",
+  "example_pt": "Ele dá um presente para ela.",
+  "example_en": "He gives a gift to her.",
+  "note": "verb dar, 3rd person singular: gives"
+ },
+ {
+  "rank": 309,
+  "word": "difícil",
+  "english": "difficult, hard",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "dee-FEE-see-oo",
+  "example_pt": "Este exercício é muito difícil.",
+  "example_en": "This exercise is very difficult.",
+  "note": ""
+ },
+ {
+  "rank": 310,
+  "word": "forma",
+  "english": "form, shape, way",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "FOHR-ma",
+  "example_pt": "Essa é a melhor forma de aprender.",
+  "example_en": "This is the best way to learn.",
+  "note": ""
+ },
+ {
+  "rank": 311,
+  "word": "contra",
+  "english": "against, versus",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "KOHN-tra",
+  "example_pt": "Eu sou contra essa ideia.",
+  "example_en": "I am against this idea.",
+  "note": ""
+ },
+ {
+  "rank": 312,
+  "word": "matar",
+  "english": "to kill",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ma-TAH",
+  "example_pt": "Ele quer matar o tempo.",
+  "example_en": "He wants to kill time.",
+  "note": ""
+ },
+ {
+  "rank": 313,
+  "word": "semana",
+  "english": "week",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "seh-MA-na",
+  "example_pt": "Tenho uma reunião na próxima semana.",
+  "example_en": "I have a meeting next week.",
+  "note": ""
+ },
+ {
+  "rank": 314,
+  "word": "dizendo",
+  "english": "saying",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "dee-ZEN-doo",
+  "example_pt": "O que você está dizendo?",
+  "example_en": "What are you saying?",
+  "note": "gerund form of dizer"
+ },
+ {
+  "rank": 315,
+  "word": "perto",
+  "english": "near, close",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "PEHR-too",
+  "example_pt": "O mercado fica perto de casa.",
+  "example_en": "The market is near my house.",
+  "note": ""
+ },
+ {
+  "rank": 316,
+  "word": "demais",
+  "english": "too much, very, excess",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "de-MAH-ees",
+  "example_pt": "Isso é difícil demais para mim.",
+  "example_en": "This is too hard for me.",
+  "note": ""
+ },
+ {
+  "rank": 317,
+  "word": "entrar",
+  "english": "to enter, to go in, to come in",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "en-TRAHR",
+  "example_pt": "Pode entrar na sala agora.",
+  "example_en": "You can go into the room now.",
+  "note": ""
+ },
+ {
+  "rank": 318,
+  "word": "esses",
+  "english": "those",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-sees",
+  "example_pt": "Esses livros são meus.",
+  "example_en": "Those books are mine.",
+  "note": "refers to objects near the person being spoken to"
+ },
+ {
+  "rank": 319,
+  "word": "deu",
+  "english": "gave, happened, worked out",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEH-oo",
+  "example_pt": "Ele me deu um presente.",
+  "example_en": "He gave me a gift.",
+  "note": "past tense of dar, 3rd person"
+ },
+ {
+  "rank": 320,
+  "word": "achei",
+  "english": "found, thought",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ah-SHEH-ee",
+  "example_pt": "Eu achei as minhas chaves.",
+  "example_en": "I found my keys.",
+  "note": "past tense of achar, 1st person"
+ },
+ {
+  "rank": 321,
+  "word": "deixe",
+  "english": "let, leave, allow",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEY-shee",
+  "example_pt": "Deixe isso em cima da mesa.",
+  "example_en": "Leave that on the table.",
+  "note": "imperative or subjunctive of deixar"
+ },
+ {
+  "rank": 322,
+  "word": "vejo",
+  "english": "see, watch",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEH-joo",
+  "example_pt": "Eu vejo você amanhã.",
+  "example_en": "I see you tomorrow.",
+  "note": "present tense of ver, 1st person"
+ },
+ {
+  "rank": 323,
+  "word": "polícia",
+  "english": "police",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "po-LEE-see-ah",
+  "example_pt": "A polícia chegou rápido.",
+  "example_en": "The police arrived quickly.",
+  "note": ""
+ },
+ {
+  "rank": 324,
+  "word": "espero",
+  "english": "hope, wait",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-PEH-roo",
+  "example_pt": "Eu espero que você venha.",
+  "example_en": "I hope that you come.",
+  "note": "from esperar, 1st person singular"
+ },
+ {
+  "rank": 325,
+  "word": "sido",
+  "english": "been",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SEE-doo",
+  "example_pt": "Ele tem sido muito gentil.",
+  "example_en": "He has been very kind.",
+  "note": "past participle of ser"
+ },
+ {
+  "rank": 326,
+  "word": "juntos",
+  "english": "together",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "JOON-toos",
+  "example_pt": "Nós vamos juntos ao cinema.",
+  "example_en": "We are going to the cinema together.",
+  "note": ""
+ },
+ {
+  "rank": 327,
+  "word": "ajuda",
+  "english": "help",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ah-JOO-dah",
+  "example_pt": "Preciso de uma ajuda aqui.",
+  "example_en": "I need some help here.",
+  "note": ""
+ },
+ {
+  "rank": 328,
+  "word": "ano",
+  "english": "year",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "AH-noo",
+  "example_pt": "Este ano foi muito bom.",
+  "example_en": "This year was very good.",
+  "note": ""
+ },
+ {
+  "rank": 329,
+  "word": "caminho",
+  "english": "path, way",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "kah-MEE-nyoo",
+  "example_pt": "Este é o caminho certo.",
+  "example_en": "This is the right path.",
+  "note": ""
+ },
+ {
+  "rank": 330,
+  "word": "nisso",
+  "english": "in that, about that",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "NEE-soo",
+  "example_pt": "Não acredito nisso.",
+  "example_en": "I do not believe in that.",
+  "note": "contraction of em + isso"
+ },
+ {
+  "rank": 331,
+  "word": "elas",
+  "english": "they",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "EH-lahz",
+  "example_pt": "Elas vão ao cinema hoje.",
+  "example_en": "They are going to the cinema today.",
+  "note": ""
+ },
+ {
+  "rank": 332,
+  "word": "quiser",
+  "english": "want",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "kee-ZEHR",
+  "example_pt": "Se você quiser, eu ajudo.",
+  "example_en": "If you want, I will help.",
+  "note": "future subjunctive of querer"
+ },
+ {
+  "rank": 333,
+  "word": "crianças",
+  "english": "children",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "kree-AHNG-sahz",
+  "example_pt": "As crianças estão brincando lá fora.",
+  "example_en": "The children are playing outside.",
+  "note": ""
+ },
+ {
+  "rank": 334,
+  "word": "manhã",
+  "english": "morning, tomorrow",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "mah-NYAH",
+  "example_pt": "Eu acordo cedo toda manhã.",
+  "example_en": "I wake up early every morning.",
+  "note": ""
+ },
+ {
+  "rank": 335,
+  "word": "for",
+  "english": "be, go",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FOHR",
+  "example_pt": "Se for verdade, estou surpreso.",
+  "example_en": "If it is true, I am surprised.",
+  "note": "future subjunctive of ser or ir"
+ },
+ {
+  "rank": 336,
+  "word": "aquela",
+  "english": "that",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "ah-KEH-lah",
+  "example_pt": "Aquela casa é muito bonita.",
+  "example_en": "That house is very beautiful.",
+  "note": ""
+ },
+ {
+  "rank": 337,
+  "word": "sorte",
+  "english": "luck",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "SOHR-chee",
+  "example_pt": "Boa sorte no seu novo emprego.",
+  "example_en": "Good luck with your new job.",
+  "note": ""
+ },
+ {
+  "rank": 338,
+  "word": "morte",
+  "english": "death",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MOHR-chee",
+  "example_pt": "Ele tem medo da morte.",
+  "example_en": "He is afraid of death.",
+  "note": ""
+ },
+ {
+  "rank": 339,
+  "word": "pensar",
+  "english": "to think",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pen-SAHR",
+  "example_pt": "Eu preciso pensar sobre isso.",
+  "example_en": "I need to think about this.",
+  "note": ""
+ },
+ {
+  "rank": 340,
+  "word": "papai",
+  "english": "dad, daddy",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "pa-PAI",
+  "example_pt": "O papai chegou em casa.",
+  "example_en": "Dad arrived home.",
+  "note": ""
+ },
+ {
+  "rank": 341,
+  "word": "aos",
+  "english": "to the",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "OWZ",
+  "example_pt": "Vou aos jogos hoje.",
+  "example_en": "I am going to the games today.",
+  "note": "contraction of a + os"
+ },
+ {
+  "rank": 342,
+  "word": "ali",
+  "english": "there, over there",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ah-LEE",
+  "example_pt": "Ele mora ali.",
+  "example_en": "He lives over there.",
+  "note": ""
+ },
+ {
+  "rank": 343,
+  "word": "veja",
+  "english": "see, look",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEH-zhah",
+  "example_pt": "Veja isso aqui.",
+  "example_en": "Look at this here.",
+  "note": "imperative of ver"
+ },
+ {
+  "rank": 344,
+  "word": "fica",
+  "english": "stays, is",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FEE-kah",
+  "example_pt": "A casa fica ali.",
+  "example_en": "The house is over there.",
+  "note": ""
+ },
+ {
+  "rank": 345,
+  "word": "teve",
+  "english": "had",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TEH-vee",
+  "example_pt": "Ele teve um problema.",
+  "example_en": "He had a problem.",
+  "note": "past tense of ter"
+ },
+ {
+  "rank": 346,
+  "word": "quarto",
+  "english": "room, fourth",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KWAHR-too",
+  "example_pt": "Eu vou para o meu quarto.",
+  "example_en": "I am going to my room.",
+  "note": ""
+ },
+ {
+  "rank": 347,
+  "word": "levar",
+  "english": "take, carry, lead",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "le-VAR",
+  "example_pt": "Posso levar você para casa?",
+  "example_en": "Can I take you home?",
+  "note": ""
+ },
+ {
+  "rank": 348,
+  "word": "filha",
+  "english": "daughter",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "FEE-lya",
+  "example_pt": "Minha filha está na escola.",
+  "example_en": "My daughter is at school.",
+  "note": ""
+ },
+ {
+  "rank": 349,
+  "word": "feito",
+  "english": "done, made",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "FEY-too",
+  "example_pt": "O trabalho está feito.",
+  "example_en": "The work is done.",
+  "note": "past participle of fazer"
+ },
+ {
+  "rank": 350,
+  "word": "minutos",
+  "english": "minutes",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "mi-NOO-toos",
+  "example_pt": "Vou esperar cinco minutos.",
+  "example_en": "I will wait for five minutes.",
+  "note": ""
+ },
+ {
+  "rank": 351,
+  "word": "morto",
+  "english": "dead",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MOR-too",
+  "example_pt": "O celular está morto.",
+  "example_en": "The phone is dead.",
+  "note": ""
+ },
+ {
+  "rank": 352,
+  "word": "porta",
+  "english": "door",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "POR-ta",
+  "example_pt": "Feche a porta, por favor.",
+  "example_en": "Close the door, please.",
+  "note": ""
+ },
+ {
+  "rank": 353,
+  "word": "tive",
+  "english": "had",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "TEE-vee",
+  "example_pt": "Eu tive um dia longo.",
+  "example_en": "I had a long day.",
+  "note": "verb ter, 1st person singular past"
+ },
+ {
+  "rank": 354,
+  "word": "entendo",
+  "english": "understand",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "en-TEN-doo",
+  "example_pt": "Eu não entendo isso.",
+  "example_en": "I do not understand this.",
+  "note": "verb entender, 1st person present"
+ },
+ {
+  "rank": 355,
+  "word": "cima",
+  "english": "top, above, up",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "SEE-ma",
+  "example_pt": "O gato está em cima da mesa.",
+  "example_en": "The cat is on the table.",
+  "note": ""
+ },
+ {
+  "rank": 356,
+  "word": "acabou",
+  "english": "finished, ended, over",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "a-ka-BOO",
+  "example_pt": "O filme já acabou.",
+  "example_en": "The movie is already over.",
+  "note": "verb acabar, 3rd person past"
+ },
+ {
+  "rank": 357,
+  "word": "tá",
+  "english": "okay, is, are",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "TAH",
+  "example_pt": "Tá tudo bem com você?",
+  "example_en": "Is everything okay with you?",
+  "note": "contraction of está"
+ },
+ {
+  "rank": 358,
+  "word": "chegar",
+  "english": "to arrive, to reach",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "shee-GAH",
+  "example_pt": "Que horas você vai chegar?",
+  "example_en": "What time will you arrive?",
+  "note": ""
+ },
+ {
+  "rank": 359,
+  "word": "num",
+  "english": "in a, in one",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "NOONG",
+  "example_pt": "Eu moro num prédio novo.",
+  "example_en": "I live in a new building.",
+  "note": "contraction of em + um"
+ },
+ {
+  "rank": 360,
+  "word": "veio",
+  "english": "came",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VAY-oo",
+  "example_pt": "Ele veio de ônibus hoje.",
+  "example_en": "He came by bus today.",
+  "note": "verb vir, 3rd person past"
+ },
+ {
+  "rank": 361,
+  "word": "água",
+  "english": "water",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "AH-gwa",
+  "example_pt": "Eu quero um copo de água.",
+  "example_en": "I want a glass of water.",
+  "note": ""
+ },
+ {
+  "rank": 362,
+  "word": "mesma",
+  "english": "same, herself, itself",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MEZ-ma",
+  "example_pt": "Nós moramos na mesma rua.",
+  "example_en": "We live on the same street.",
+  "note": ""
+ },
+ {
+  "rank": 363,
+  "word": "dê",
+  "english": "give",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEE",
+  "example_pt": "Espero que ele dê o presente.",
+  "example_en": "I hope he gives the gift.",
+  "note": "subjunctive of dar"
+ },
+ {
+  "rank": 364,
+  "word": "significa",
+  "english": "means, signifies",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "sig-nee-FEE-ka",
+  "example_pt": "O que isso significa?",
+  "example_en": "What does this mean?",
+  "note": ""
+ },
+ {
+  "rank": 365,
+  "word": "teria",
+  "english": "would have",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "te-REE-ah",
+  "example_pt": "Eu teria feito isso antes.",
+  "example_en": "I would have done this before.",
+  "note": "conditional of ter"
+ },
+ {
+  "rank": 366,
+  "word": "pronto",
+  "english": "ready, done",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "PRON-too",
+  "example_pt": "O jantar está pronto.",
+  "example_en": "Dinner is ready.",
+  "note": ""
+ },
+ {
+  "rank": 367,
+  "word": "esposa",
+  "english": "wife",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "es-PO-za",
+  "example_pt": "Minha esposa trabalha muito.",
+  "example_en": "My wife works a lot.",
+  "note": ""
+ },
+ {
+  "rank": 368,
+  "word": "vir",
+  "english": "to come",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEER",
+  "example_pt": "Você vai vir amanhã?",
+  "example_en": "Are you going to come tomorrow?",
+  "note": ""
+ },
+ {
+  "rank": 369,
+  "word": "acredito",
+  "english": "I believe",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "a-kre-DEE-too",
+  "example_pt": "Eu acredito em você.",
+  "example_en": "I believe in you.",
+  "note": ""
+ },
+ {
+  "rank": 370,
+  "word": "ouvir",
+  "english": "to hear, to listen",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "o-VEER",
+  "example_pt": "Gosto de ouvir música.",
+  "example_en": "I like to listen to music.",
+  "note": ""
+ },
+ {
+  "rank": 371,
+  "word": "gosta",
+  "english": "likes",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "GOS-ta",
+  "example_pt": "Ela gosta de café.",
+  "example_en": "She likes coffee.",
+  "note": "verb gostar, 3rd person singular"
+ },
+ {
+  "rank": 372,
+  "word": "morrer",
+  "english": "to die",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "mo-HEH",
+  "example_pt": "Não quero morrer agora.",
+  "example_en": "I do not want to die now.",
+  "note": ""
+ },
+ {
+  "rank": 373,
+  "word": "nossos",
+  "english": "our",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "NOH-soos",
+  "example_pt": "Estes são nossos amigos.",
+  "example_en": "These are our friends.",
+  "note": ""
+ },
+ {
+  "rank": 374,
+  "word": "olhos",
+  "english": "eyes",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "OH-yoos",
+  "example_pt": "Ele tem olhos azuis.",
+  "example_en": "He has blue eyes.",
+  "note": ""
+ },
+ {
+  "rank": 375,
+  "word": "garoto",
+  "english": "boy",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ga-ROH-too",
+  "example_pt": "Aquele garoto é muito inteligente.",
+  "example_en": "That boy is very intelligent.",
+  "note": ""
+ },
+ {
+  "rank": 376,
+  "word": "última",
+  "english": "last",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "UL-chee-ma",
+  "example_pt": "Esta é a última chance.",
+  "example_en": "This is the last chance.",
+  "note": ""
+ },
+ {
+  "rank": 377,
+  "word": "coração",
+  "english": "heart",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ko-ra-SOWNG",
+  "example_pt": "Meu coração está batendo forte.",
+  "example_en": "My heart is beating fast.",
+  "note": ""
+ },
+ {
+  "rank": 378,
+  "word": "contar",
+  "english": "to tell, to count",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "kohn-TAH",
+  "example_pt": "Preciso contar uma novidade.",
+  "example_en": "I need to tell some news.",
+  "note": ""
+ },
+ {
+  "rank": 379,
+  "word": "importante",
+  "english": "important",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "im-por-TAHN-chee",
+  "example_pt": "Isso é muito importante para mim.",
+  "example_en": "This is very important to me.",
+  "note": ""
+ },
+ {
+  "rank": 380,
+  "word": "jogo",
+  "english": "game, match",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ZHOO-goo",
+  "example_pt": "Vamos assistir ao jogo hoje?",
+  "example_en": "Shall we watch the game today?",
+  "note": ""
+ },
+ {
+  "rank": 381,
+  "word": "acontecendo",
+  "english": "happening",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ah-kon-teh-SEN-doo",
+  "example_pt": "O que está acontecendo aqui?",
+  "example_en": "What is happening here?",
+  "note": "gerund of acontecer"
+ },
+ {
+  "rank": 382,
+  "word": "razão",
+  "english": "reason, right",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ha-ZOWNG",
+  "example_pt": "Você tem razão sobre isso.",
+  "example_en": "You are right about that.",
+  "note": ""
+ },
+ {
+  "rank": 383,
+  "word": "mãos",
+  "english": "hands",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MOWNGS",
+  "example_pt": "Lave as suas mãos agora.",
+  "example_en": "Wash your hands now.",
+  "note": ""
+ },
+ {
+  "rank": 384,
+  "word": "devo",
+  "english": "must, should, owe",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEH-voo",
+  "example_pt": "O que eu devo fazer agora?",
+  "example_en": "What should I do now?",
+  "note": "verb dever, 1st person singular"
+ },
+ {
+  "rank": 385,
+  "word": "ideia",
+  "english": "idea",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ee-DEH-ah",
+  "example_pt": "Essa é uma ótima ideia.",
+  "example_en": "That is a great idea.",
+  "note": ""
+ },
+ {
+  "rank": 386,
+  "word": "consigo",
+  "english": "can, manage",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "kon-SEE-goo",
+  "example_pt": "Eu não consigo abrir isto.",
+  "example_en": "I cannot open this.",
+  "note": "verb conseguir, 1st person singular"
+ },
+ {
+  "rank": 387,
+  "word": "idiota",
+  "english": "idiot, moron",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ee-jee-OH-tah",
+  "example_pt": "Ele é um idiota.",
+  "example_en": "He is an idiot.",
+  "note": ""
+ },
+ {
+  "rank": 388,
+  "word": "passar",
+  "english": "to pass, to spend, to stop by",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pah-SSAHR",
+  "example_pt": "Vou passar na sua casa.",
+  "example_en": "I will stop by your house.",
+  "note": ""
+ },
+ {
+  "rank": 389,
+  "word": "havia",
+  "english": "there was, there were",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ah-VAH-ee-ah",
+  "example_pt": "Havia muitas pessoas lá.",
+  "example_en": "There were many people there.",
+  "note": "imperfect tense of haver"
+ },
+ {
+  "rank": 390,
+  "word": "problemas",
+  "english": "problems",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "proh-BLEH-mahs",
+  "example_pt": "Eu tenho muitos problemas.",
+  "example_en": "I have many problems.",
+  "note": ""
+ },
+ {
+  "rank": 391,
+  "word": "parar",
+  "english": "to stop",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pah-RAHR",
+  "example_pt": "O carro vai parar ali.",
+  "example_en": "The car will stop there.",
+  "note": ""
+ },
+ {
+  "rank": 392,
+  "word": "senhora",
+  "english": "ma'am, lady, Mrs",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "see-NYOH-rah",
+  "example_pt": "Com licença, senhora.",
+  "example_en": "Excuse me, ma'am.",
+  "note": ""
+ },
+ {
+  "rank": 393,
+  "word": "fim",
+  "english": "end",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "feem",
+  "example_pt": "Este é o fim.",
+  "example_en": "This is the end.",
+  "note": ""
+ },
+ {
+  "rank": 394,
+  "word": "corpo",
+  "english": "body",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KOHR-poo",
+  "example_pt": "Eu cuido do meu corpo.",
+  "example_en": "I take care of my body.",
+  "note": ""
+ },
+ {
+  "rank": 395,
+  "word": "chefe",
+  "english": "boss, manager",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "SHE-fe",
+  "example_pt": "O meu chefe é muito legal.",
+  "example_en": "My boss is very cool.",
+  "note": ""
+ },
+ {
+  "rank": 396,
+  "word": "poder",
+  "english": "power, ability",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "po-DEHR",
+  "example_pt": "Eu tenho o poder de escolher.",
+  "example_en": "I have the power to choose.",
+  "note": ""
+ },
+ {
+  "rank": 397,
+  "word": "mamãe",
+  "english": "mom, mommy",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ma-MAH-ee",
+  "example_pt": "A mamãe está na cozinha.",
+  "example_en": "Mom is in the kitchen.",
+  "note": ""
+ },
+ {
+  "rank": 398,
+  "word": "ia",
+  "english": "was going, used to go",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "EE-ah",
+  "example_pt": "Eu ia viajar amanhã.",
+  "example_en": "I was going to travel tomorrow.",
+  "note": "imperfect of ir, 1st or 3rd person"
+ },
+ {
+  "rank": 399,
+  "word": "cuidado",
+  "english": "care, caution",
+  "part_of_speech": "noun, interjection",
+  "pronunciation_hint": "koo-ee-DAH-doo",
+  "example_pt": "Cuidado com o cachorro bravo.",
+  "example_en": "Watch out for the angry dog.",
+  "note": ""
+ },
+ {
+  "rank": 400,
+  "word": "começar",
+  "english": "to start, to begin",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "koo-meh-SAHR",
+  "example_pt": "Vamos começar a aula agora.",
+  "example_en": "Let's start the class now.",
+  "note": ""
+ },
+ {
+  "rank": 401,
+  "word": "espera",
+  "english": "wait",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-PEH-rah",
+  "example_pt": "Ele espera o ônibus todo dia.",
+  "example_en": "He waits for the bus every day.",
+  "note": "present tense of esperar"
+ },
+ {
+  "rank": 402,
+  "word": "ficou",
+  "english": "stayed, became",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "fee-KOH",
+  "example_pt": "O tempo ficou frio hoje.",
+  "example_en": "The weather became cold today.",
+  "note": "past tense of ficar"
+ },
+ {
+  "rank": 403,
+  "word": "conta",
+  "english": "bill, account, count",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "CON-tah",
+  "example_pt": "Você pode pagar a conta?",
+  "example_en": "Can you pay the bill?",
+  "note": ""
+ },
+ {
+  "rank": 404,
+  "word": "exatamente",
+  "english": "exactly",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "eh-zah-tah-MEN-chee",
+  "example_pt": "É exatamente isso que eu quero.",
+  "example_en": "That is exactly what I want.",
+  "note": ""
+ },
+ {
+  "rank": 405,
+  "word": "arma",
+  "english": "weapon, gun",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "AR-mah",
+  "example_pt": "A polícia encontrou uma arma.",
+  "example_en": "The police found a weapon.",
+  "note": ""
+ },
+ {
+  "rank": 406,
+  "word": "longe",
+  "english": "far, distant",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "LOHN-jee",
+  "example_pt": "A casa dele é muito longe.",
+  "example_en": "His house is very far.",
+  "note": ""
+ },
+ {
+  "rank": 407,
+  "word": "escola",
+  "english": "school",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "es-KOH-lah",
+  "example_pt": "As crianças vão para a escola.",
+  "example_en": "The children go to school.",
+  "note": ""
+ },
+ {
+  "rank": 408,
+  "word": "tentar",
+  "english": "to try, to attempt",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ten-TAH",
+  "example_pt": "Você precisa tentar de novo.",
+  "example_en": "You need to try again.",
+  "note": ""
+ },
+ {
+  "rank": 409,
+  "word": "pois",
+  "english": "because, since, for",
+  "part_of_speech": "conjunction",
+  "pronunciation_hint": "POY-ss",
+  "example_pt": "Eu não fui, pois estava cansado.",
+  "example_en": "I did not go because I was tired.",
+  "note": "often used as because"
+ },
+ {
+  "rank": 410,
+  "word": "terra",
+  "english": "earth, ground, land",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "TEH-hah",
+  "example_pt": "Ele caiu no chão de terra.",
+  "example_en": "He fell on the dirt ground.",
+  "note": ""
+ },
+ {
+  "rank": 411,
+  "word": "droga",
+  "english": "drug, damn",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "DROO-gah",
+  "example_pt": "Que droga, esqueci minha chave.",
+  "example_en": "Damn, I forgot my key.",
+  "note": "also used as an exclamation like darn"
+ },
+ {
+  "rank": 412,
+  "word": "ontem",
+  "english": "yesterday",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "ON-teem",
+  "example_pt": "Eu não fui trabalhar ontem.",
+  "example_en": "I did not go to work yesterday.",
+  "note": ""
+ },
+ {
+  "rank": 413,
+  "word": "pensando",
+  "english": "thinking",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pen-SAWN-doo",
+  "example_pt": "Estou pensando em viajar.",
+  "example_en": "I am thinking about traveling.",
+  "note": "gerund of pensar"
+ },
+ {
+  "rank": 414,
+  "word": "única",
+  "english": "only, unique",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "OO-nee-kah",
+  "example_pt": "Essa é a única opção.",
+  "example_en": "This is the only option.",
+  "note": ""
+ },
+ {
+  "rank": 415,
+  "word": "devia",
+  "english": "should, ought to",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "de-VEE-ah",
+  "example_pt": "Você devia descansar mais.",
+  "example_en": "You should rest more.",
+  "note": "imperfect tense of dever"
+ },
+ {
+  "rank": 416,
+  "word": "sendo",
+  "english": "being",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "SEEN-doo",
+  "example_pt": "Ele está sendo muito gentil.",
+  "example_en": "He is being very kind.",
+  "note": "gerund of ser"
+ },
+ {
+  "rank": 417,
+  "word": "causa",
+  "english": "cause, reason",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KOW-zah",
+  "example_pt": "Qual é a causa do problema?",
+  "example_en": "What is the cause of the problem?",
+  "note": ""
+ },
+ {
+  "rank": 418,
+  "word": "guerra",
+  "english": "war",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "GEH-hah",
+  "example_pt": "Eles não querem uma guerra.",
+  "example_en": "They do not want a war.",
+  "note": ""
+ },
+ {
+  "rank": 419,
+  "word": "chance",
+  "english": "chance, opportunity",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "SHAN-ssi",
+  "example_pt": "Eu quero uma chance.",
+  "example_en": "I want a chance.",
+  "note": ""
+ },
+ {
+  "rank": 420,
+  "word": "usar",
+  "english": "to use, to wear",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "oo-ZAH",
+  "example_pt": "Posso usar seu telefone?",
+  "example_en": "Can I use your phone?",
+  "note": ""
+ },
+ {
+  "rank": 421,
+  "word": "marido",
+  "english": "husband",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "mah-REE-doo",
+  "example_pt": "Meu marido está trabalhando.",
+  "example_en": "My husband is working.",
+  "note": ""
+ },
+ {
+  "rank": 422,
+  "word": "mão",
+  "english": "hand",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MOWNG",
+  "example_pt": "Dê-me a mão.",
+  "example_en": "Give me your hand.",
+  "note": ""
+ },
+ {
+  "rank": 423,
+  "word": "tal",
+  "english": "such, like that",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "TAW",
+  "example_pt": "Não fale tal coisa.",
+  "example_en": "Do not say such a thing.",
+  "note": ""
+ },
+ {
+  "rank": 424,
+  "word": "numa",
+  "english": "in a",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "NOO-mah",
+  "example_pt": "Moro numa casa grande.",
+  "example_en": "I live in a big house.",
+  "note": "contraction of em + uma"
+ },
+ {
+  "rank": 425,
+  "word": "trabalhar",
+  "english": "to work",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "trah-bah-LYAR",
+  "example_pt": "Tenho que trabalhar hoje.",
+  "example_en": "I have to work today.",
+  "note": ""
+ },
+ {
+  "rank": 426,
+  "word": "sangue",
+  "english": "blood",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "SANG-gee",
+  "example_pt": "Ele perdeu muito sangue.",
+  "example_en": "He lost a lot of blood.",
+  "note": ""
+ },
+ {
+  "rank": 427,
+  "word": "música",
+  "english": "music, song",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MOO-zee-kah",
+  "example_pt": "Eu adoro ouvir música.",
+  "example_en": "I love listening to music.",
+  "note": ""
+ },
+ {
+  "rank": 428,
+  "word": "esperar",
+  "english": "to wait, to hope",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-peh-HAH",
+  "example_pt": "Você pode esperar um pouco?",
+  "example_en": "Can you wait a little?",
+  "note": ""
+ },
+ {
+  "rank": 429,
+  "word": "querem",
+  "english": "they want",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "KEH-reeng",
+  "example_pt": "Eles querem ir embora.",
+  "example_en": "They want to leave.",
+  "note": "verb querer, 3rd person plural present"
+ },
+ {
+  "rank": 430,
+  "word": "uns",
+  "english": "some, a few",
+  "part_of_speech": "determiner",
+  "pronunciation_hint": "oongz",
+  "example_pt": "Eu tenho uns amigos aqui.",
+  "example_en": "I have some friends here.",
+  "note": ""
+ },
+ {
+  "rank": 431,
+  "word": "nenhuma",
+  "english": "none, not any",
+  "part_of_speech": "pronoun",
+  "pronunciation_hint": "neeng-GOO-mah",
+  "example_pt": "Não tenho nenhuma dúvida.",
+  "example_en": "I do not have any doubts.",
+  "note": ""
+ },
+ {
+  "rank": 432,
+  "word": "tivesse",
+  "english": "had",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "chee-VEH-see",
+  "example_pt": "Se eu tivesse dinheiro, viajaria.",
+  "example_en": "If I had money, I would travel.",
+  "note": "verb ter, imperfect subjunctive"
+ },
+ {
+  "rank": 433,
+  "word": "digo",
+  "english": "I say, I tell",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DEE-goo",
+  "example_pt": "Eu digo a verdade.",
+  "example_en": "I tell the truth.",
+  "note": "verb dizer, 1st person singular present"
+ },
+ {
+  "rank": 434,
+  "word": "estranho",
+  "english": "strange, weird",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "es-TRAH-nyoo",
+  "example_pt": "Isso é muito estranho.",
+  "example_en": "This is very strange.",
+  "note": ""
+ },
+ {
+  "rank": 435,
+  "word": "maior",
+  "english": "bigger, largest, greatest",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "ma-YOHR",
+  "example_pt": "Ele é o maior da turma.",
+  "example_en": "He is the biggest in the class.",
+  "note": ""
+ },
+ {
+  "rank": 436,
+  "word": "velho",
+  "english": "old",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "VEL-yoo",
+  "example_pt": "Meu carro é muito velho.",
+  "example_en": "My car is very old.",
+  "note": ""
+ },
+ {
+  "rank": 437,
+  "word": "faço",
+  "english": "I do, I make",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FA-soo",
+  "example_pt": "Eu faço o jantar hoje.",
+  "example_en": "I make dinner today.",
+  "note": "verb fazer, 1st person singular present"
+ },
+ {
+  "rank": 438,
+  "word": "boca",
+  "english": "mouth",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "BOH-ka",
+  "example_pt": "Ela abriu a boca para falar.",
+  "example_en": "She opened her mouth to speak.",
+  "note": ""
+ },
+ {
+  "rank": 439,
+  "word": "houve",
+  "english": "there was, happened",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "OH-vee",
+  "example_pt": "Houve um problema no trânsito.",
+  "example_en": "There was a problem in traffic.",
+  "note": "verb haver, past tense"
+ },
+ {
+  "rank": 440,
+  "word": "festa",
+  "english": "party",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "FES-ta",
+  "example_pt": "Vamos para uma festa hoje.",
+  "example_en": "We are going to a party today.",
+  "note": ""
+ },
+ {
+  "rank": 441,
+  "word": "estavam",
+  "english": "they were, you all were",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-TA-vawn",
+  "example_pt": "Eles estavam muito cansados.",
+  "example_en": "They were very tired.",
+  "note": "verb estar, 3rd person plural past"
+ },
+ {
+  "rank": 442,
+  "word": "fala",
+  "english": "speaks, talk",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "FA-la",
+  "example_pt": "Ela fala português muito bem.",
+  "example_en": "She speaks Portuguese very well.",
+  "note": "verb falar, 3rd person singular present"
+ },
+ {
+  "rank": 443,
+  "word": "mulheres",
+  "english": "women",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "moo-YEH-deez",
+  "example_pt": "As mulheres estão conversando.",
+  "example_en": "The women are talking.",
+  "note": "plural of mulher"
+ },
+ {
+  "rank": 444,
+  "word": "conhece",
+  "english": "knows, meets",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ko-NYEH-see",
+  "example_pt": "Ele conhece este lugar.",
+  "example_en": "He knows this place.",
+  "note": "verb conhecer, 3rd person singular"
+ },
+ {
+  "rank": 445,
+  "word": "ouvi",
+  "english": "heard",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "oh-VEE",
+  "example_pt": "Eu ouvi um barulho estranho.",
+  "example_en": "I heard a strange noise.",
+  "note": "verb ouvir, 1st person past"
+ },
+ {
+  "rank": 446,
+  "word": "tirar",
+  "english": "to remove, to take off, to take out",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "tee-RAHR",
+  "example_pt": "Pode tirar o casaco.",
+  "example_en": "You can take off the coat.",
+  "note": ""
+ },
+ {
+  "rank": 447,
+  "word": "esperando",
+  "english": "waiting",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "es-pee-RAHN-doo",
+  "example_pt": "Estou esperando você aqui.",
+  "example_en": "I am waiting for you here.",
+  "note": "gerund of esperar"
+ },
+ {
+  "rank": 448,
+  "word": "podia",
+  "english": "could, was able to",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "po-DEE-ah",
+  "example_pt": "Eu não podia sair ontem.",
+  "example_en": "I could not go out yesterday.",
+  "note": "verb poder, imperfect past"
+ },
+ {
+  "rank": 449,
+  "word": "licença",
+  "english": "permission, excuse me",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "lee-SEN-sah",
+  "example_pt": "Com licença, posso passar?",
+  "example_en": "Excuse me, can I pass?",
+  "note": ""
+ },
+ {
+  "rank": 450,
+  "word": "capitão",
+  "english": "captain",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "kah-pee-TOW",
+  "example_pt": "O capitão chegou agora.",
+  "example_en": "The captain arrived just now.",
+  "note": ""
+ },
+ {
+  "rank": 451,
+  "word": "preocupe",
+  "english": "worry, concern",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "pre-o-KOO-pee",
+  "example_pt": "Não se preocupe com isso.",
+  "example_en": "Don't worry about that.",
+  "note": "subjunctive or imperative form of preocupar"
+ },
+ {
+  "rank": 452,
+  "word": "comer",
+  "english": "eat",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ko-MEH",
+  "example_pt": "Eu preciso comer agora.",
+  "example_en": "I need to eat now.",
+  "note": ""
+ },
+ {
+  "rank": 453,
+  "word": "fácil",
+  "english": "easy",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "FA-see-w",
+  "example_pt": "Isso é muito fácil.",
+  "example_en": "That is very easy.",
+  "note": ""
+ },
+ {
+  "rank": 454,
+  "word": "deixa",
+  "english": "let, leave",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "DAY-sha",
+  "example_pt": "Deixa eu falar com ele.",
+  "example_en": "Let me talk to him.",
+  "note": ""
+ },
+ {
+  "rank": 455,
+  "word": "novamente",
+  "english": "again",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "no-va-MEN-chee",
+  "example_pt": "Vamos tentar novamente.",
+  "example_en": "Let us try again.",
+  "note": ""
+ },
+ {
+  "rank": 456,
+  "word": "além",
+  "english": "beyond, besides, furthermore",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "a-LEN",
+  "example_pt": "Além disso, ele é legal.",
+  "example_en": "Besides that, he is nice.",
+  "note": ""
+ },
+ {
+  "rank": 457,
+  "word": "irmã",
+  "english": "sister",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "eer-MA",
+  "example_pt": "Minha irmã estuda muito.",
+  "example_en": "My sister studies a lot.",
+  "note": ""
+ },
+ {
+  "rank": 458,
+  "word": "meses",
+  "english": "months",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "MEH-zis",
+  "example_pt": "Faz dois meses que não o vejo.",
+  "example_en": "It has been two months since I saw him.",
+  "note": ""
+ },
+ {
+  "rank": 459,
+  "word": "eram",
+  "english": "were",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "EH-rahn",
+  "example_pt": "Eles eram amigos na escola.",
+  "example_en": "They were friends in school.",
+  "note": "verb ser, imperfect, 3rd person plural"
+ },
+ {
+  "rank": 460,
+  "word": "suficiente",
+  "english": "enough, sufficient",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "soo-fee-chee-EN-chee",
+  "example_pt": "Isso é suficiente para mim.",
+  "example_en": "This is enough for me.",
+  "note": ""
+ },
+ {
+  "rank": 461,
+  "word": "pais",
+  "english": "parents",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "pa-EES",
+  "example_pt": "Meus pais moram em São Paulo.",
+  "example_en": "My parents live in São Paulo.",
+  "note": ""
+ },
+ {
+  "rank": 462,
+  "word": "segundo",
+  "english": "second, according to",
+  "part_of_speech": "preposition / adjective",
+  "pronunciation_hint": "seh-GOON-doo",
+  "example_pt": "Segundo ele, vai chover hoje.",
+  "example_en": "According to him, it will rain today.",
+  "note": ""
+ },
+ {
+  "rank": 463,
+  "word": "sabemos",
+  "english": "we know",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "sa-BEH-moos",
+  "example_pt": "Nós sabemos a verdade.",
+  "example_en": "We know the truth.",
+  "note": ""
+ },
+ {
+  "rank": 464,
+  "word": "muitas",
+  "english": "many, a lot of",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MOO-ee-tahs",
+  "example_pt": "Comprei muitas frutas hoje.",
+  "example_en": "I bought many fruits today.",
+  "note": ""
+ },
+ {
+  "rank": 465,
+  "word": "cinco",
+  "english": "five",
+  "part_of_speech": "numeral",
+  "pronunciation_hint": "SEEN-koo",
+  "example_pt": "Tenho cinco reais na carteira.",
+  "example_en": "I have five reais in my wallet.",
+  "note": ""
+ },
+ {
+  "rank": 466,
+  "word": "bebê",
+  "english": "baby",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "beh-BEH",
+  "example_pt": "O bebê dorme no berço.",
+  "example_en": "The baby sleeps in the crib.",
+  "note": ""
+ },
+ {
+  "rank": 467,
+  "word": "matou",
+  "english": "killed",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ma-TOO",
+  "example_pt": "Ele matou a barata.",
+  "example_en": "He killed the cockroach.",
+  "note": "past tense of matar"
+ },
+ {
+  "rank": 468,
+  "word": "querido",
+  "english": "dear, beloved",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "keh-REE-doo",
+  "example_pt": "Você é muito querido.",
+  "example_en": "You are very dear.",
+  "note": ""
+ },
+ {
+  "rank": 469,
+  "word": "muita",
+  "english": "much, a lot of",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MOO-ee-tah",
+  "example_pt": "Tem muita gente aqui.",
+  "example_en": "There are a lot of people here.",
+  "note": ""
+ },
+ {
+  "rank": 470,
+  "word": "saia",
+  "english": "skirt, leave",
+  "part_of_speech": "noun, verb",
+  "pronunciation_hint": "SAH-yah",
+  "example_pt": "Ela comprou uma saia nova.",
+  "example_en": "She bought a new skirt.",
+  "note": "also verb imperative of sair"
+ },
+ {
+  "rank": 471,
+  "word": "muitos",
+  "english": "many, a lot of",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "MOO-ee-toos",
+  "example_pt": "Muitos amigos vieram hoje.",
+  "example_en": "Many friends came today.",
+  "note": ""
+ },
+ {
+  "rank": 472,
+  "word": "número",
+  "english": "number",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "NOO-meh-roo",
+  "example_pt": "Qual é o seu número?",
+  "example_en": "What is your number?",
+  "note": ""
+ },
+ {
+  "rank": 473,
+  "word": "vê",
+  "english": "sees, watches",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEE",
+  "example_pt": "Ele vê tudo.",
+  "example_en": "He sees everything.",
+  "note": "verb ver, 3rd person singular"
+ },
+ {
+  "rank": 474,
+  "word": "deixou",
+  "english": "left, let, allowed",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "day-SHOO",
+  "example_pt": "Ele deixou a chave na mesa.",
+  "example_en": "He left the key on the table.",
+  "note": "past tense of deixar"
+ },
+ {
+  "rank": 475,
+  "word": "conseguir",
+  "english": "get, manage, achieve",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "con-seh-GEER",
+  "example_pt": "Eu preciso conseguir um emprego novo.",
+  "example_en": "I need to get a new job.",
+  "note": ""
+ },
+ {
+  "rank": 476,
+  "word": "lembra",
+  "english": "remember, reminds",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "LEM-brah",
+  "example_pt": "Você lembra do meu nome?",
+  "example_en": "Do you remember my name?",
+  "note": ""
+ },
+ {
+  "rank": 477,
+  "word": "dessa",
+  "english": "of this, from this",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "DESS-ah",
+  "example_pt": "Eu não gosto dessa ideia.",
+  "example_en": "I do not like this idea.",
+  "note": "contraction of de + essa"
+ },
+ {
+  "rank": 478,
+  "word": "morreu",
+  "english": "died",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "moh-HEW",
+  "example_pt": "O cachorro morreu ontem.",
+  "example_en": "The dog died yesterday.",
+  "note": ""
+ },
+ {
+  "rank": 479,
+  "word": "tomar",
+  "english": "take, drink",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "toh-MAH",
+  "example_pt": "Vamos tomar um café agora?",
+  "example_en": "Shall we have a coffee now?",
+  "note": ""
+ },
+ {
+  "rank": 480,
+  "word": "bastante",
+  "english": "enough, plenty, a lot",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "bass-TAHN-chee",
+  "example_pt": "Ela comeu bastante hoje.",
+  "example_en": "She ate a lot today.",
+  "note": ""
+ },
+ {
+  "rank": 481,
+  "word": "neste",
+  "english": "in this",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "NES-chee",
+  "example_pt": "Estou pensando neste problema agora.",
+  "example_en": "I am thinking about this problem now.",
+  "note": "contraction of em + este"
+ },
+ {
+  "rank": 482,
+  "word": "maneira",
+  "english": "way, manner, method",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ma-NAY-ra",
+  "example_pt": "Essa é a melhor maneira de fazer isso.",
+  "example_en": "That is the best way to do it.",
+  "note": ""
+ },
+ {
+  "rank": 483,
+  "word": "quatro",
+  "english": "four",
+  "part_of_speech": "numeral",
+  "pronunciation_hint": "KWA-troo",
+  "example_pt": "Tenho quatro irmãos.",
+  "example_en": "I have four brothers.",
+  "note": ""
+ },
+ {
+  "rank": 484,
+  "word": "filhos",
+  "english": "children, sons",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "FEE-lyoos",
+  "example_pt": "Meus filhos estão na escola.",
+  "example_en": "My children are at school.",
+  "note": ""
+ },
+ {
+  "rank": 485,
+  "word": "acontecer",
+  "english": "to happen, to occur",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "a-kon-te-SEH",
+  "example_pt": "O que vai acontecer hoje?",
+  "example_en": "What is going to happen today?",
+  "note": ""
+ },
+ {
+  "rank": 486,
+  "word": "criança",
+  "english": "child, kid",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "kree-OWNG-sa",
+  "example_pt": "A criança está brincando.",
+  "example_en": "The child is playing.",
+  "note": ""
+ },
+ {
+  "rank": 487,
+  "word": "dormir",
+  "english": "to sleep",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "dor-MEER",
+  "example_pt": "Preciso dormir cedo hoje.",
+  "example_en": "I need to sleep early today.",
+  "note": ""
+ },
+ {
+  "rank": 488,
+  "word": "durante",
+  "english": "during, for",
+  "part_of_speech": "preposition",
+  "pronunciation_hint": "doo-RAHN-chee",
+  "example_pt": "Ele falou durante a reunião.",
+  "example_en": "He spoke during the meeting.",
+  "note": ""
+ },
+ {
+  "rank": 489,
+  "word": "possa",
+  "english": "can, may",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "PO-sah",
+  "example_pt": "Espero que você possa vir.",
+  "example_en": "I hope you can come.",
+  "note": "subjunctive of poder"
+ },
+ {
+  "rank": 490,
+  "word": "desse",
+  "english": "of that, about that",
+  "part_of_speech": "contraction",
+  "pronunciation_hint": "DEH-see",
+  "example_pt": "Não gosto desse livro.",
+  "example_en": "I do not like that book.",
+  "note": "contraction of de + esse"
+ },
+ {
+  "rank": 491,
+  "word": "vindo",
+  "english": "coming",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "VEEN-doo",
+  "example_pt": "Ele está vindo agora.",
+  "example_en": "He is coming now.",
+  "note": "gerund of vir"
+ },
+ {
+  "rank": 492,
+  "word": "certa",
+  "english": "certain, right, sure",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "SEHR-tah",
+  "example_pt": "Essa é a resposta certa.",
+  "example_en": "This is the right answer.",
+  "note": ""
+ },
+ {
+  "rank": 493,
+  "word": "café",
+  "english": "coffee, breakfast",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "kah-FEH",
+  "example_pt": "Eu quero um café, por favor.",
+  "example_en": "I want a coffee, please.",
+  "note": ""
+ },
+ {
+  "rank": 494,
+  "word": "possível",
+  "english": "possible",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "po-SEE-vee-oo",
+  "example_pt": "Isso não é possível.",
+  "example_en": "That is not possible.",
+  "note": ""
+ },
+ {
+  "rank": 495,
+  "word": "casamento",
+  "english": "wedding, marriage",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "kah-zah-MEEN-too",
+  "example_pt": "O casamento será sábado.",
+  "example_en": "The wedding will be Saturday.",
+  "note": ""
+ },
+ {
+  "rank": 496,
+  "word": "irá",
+  "english": "will go",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ee-RAH",
+  "example_pt": "Ele irá viajar amanhã.",
+  "example_en": "He will travel tomorrow.",
+  "note": "future tense of ir"
+ },
+ {
+  "rank": 497,
+  "word": "acordo",
+  "english": "agreement, deal",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ah-KOR-doo",
+  "example_pt": "Nós fizemos um acordo.",
+  "example_en": "We made a deal.",
+  "note": ""
+ },
+ {
+  "rank": 498,
+  "word": "quis",
+  "english": "wanted",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "KEES",
+  "example_pt": "Ele não quis ir.",
+  "example_en": "He did not want to go.",
+  "note": "past tense of querer"
+ },
+ {
+  "rank": 499,
+  "word": "equipe",
+  "english": "team, staff",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "ee-KEE-pee",
+  "example_pt": "A equipe é muito boa.",
+  "example_en": "The team is very good.",
+  "note": ""
+ },
+ {
+  "rank": 500,
+  "word": "conheço",
+  "english": "know",
+  "part_of_speech": "verb",
+  "pronunciation_hint": "ko-NYEH-soo",
+  "example_pt": "Eu conheço esse lugar.",
+  "example_en": "I know this place.",
+  "note": "1st person of conhecer"
+ },
+ {
+  "rank": 501,
+  "word": "ruim",
+  "english": "bad",
+  "part_of_speech": "adjective",
+  "pronunciation_hint": "hoo-EEM",
+  "example_pt": "O filme é muito ruim.",
+  "example_en": "The movie is very bad.",
+  "note": ""
+ },
+ {
+  "rank": 502,
+  "word": "culpa",
+  "english": "fault, blame",
+  "part_of_speech": "noun",
+  "pronunciation_hint": "KOOL-pah",
+  "example_pt": "A culpa não foi minha.",
+  "example_en": "The fault was not mine.",
+  "note": ""
+ },
+ {
+  "rank": 503,
+  "word": "jantar",
+  "english": "dinner, to dine",
+  "part_of_speech": "noun/verb",
+  "pronunciation_hint": "jan-TAHR",
+  "example_pt": "Vamos jantar fora hoje?",
+  "example_en": "Shall we eat dinner out today?",
+  "note": ""
+ },
+ {
+  "rank": 504,
+  "word": "provavelmente",
+  "english": "probably",
+  "part_of_speech": "adverb",
+  "pronunciation_hint": "pro-vah-vew-MEN-chee",
+  "example_pt": "Ele provavelmente vai chegar cedo.",
+  "example_en": "He will probably arrive early.",
+  "note": ""
+ }
+]
